@@ -10,7 +10,8 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 ROOT = Path(__file__).resolve().parents[1]
 PROJECT = ROOT
-NAME = "arch-ppt-creator"
+PROJECT_NAME = "OB-PPT-Creator"
+NAME = PROJECT_NAME.lower()
 SOURCE = PROJECT / NAME
 FILES = ("SKILL.md", "agents/openai.yaml", "assets/gallery.html",
          "assets/icon.svg", "references/guide.md", "scripts/figures.cjs")
@@ -36,7 +37,9 @@ def checked_files():
     meta = header[1:header.index("---", 1)]
     require(f"name: {NAME}" in meta and any(re.match(r"^description:\s+\S", s) for s in meta),
             "Check the skill name and description")
-    require(NAME in files["agents/openai.yaml"].decode(), "Check the display metadata")
+    ui = files["agents/openai.yaml"].decode()
+    require(f"display_name: {PROJECT_NAME}" in ui and f"${NAME}" in ui,
+            "Check the display name and skill identifier")
     ET.fromstring(files["assets/icon.svg"])
     return files
 
@@ -72,7 +75,7 @@ def main():
     require(recorded.is_file() and not recorded.is_symlink() and recorded.read_text(encoding="ascii") == hashes,
             "Files differ from the saved skill snapshot")
     check_gallery()
-    target = ROOT / "dist" / f"{NAME}-{version}.zip"
+    target = ROOT / "dist" / f"{PROJECT_NAME}-{version}.zip"
     target.parent.mkdir(exist_ok=True)
     with ZipFile(target, "w") as archive:
         for name, data in files.items():

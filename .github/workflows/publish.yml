@@ -1,4 +1,4 @@
-name: Publish arch-ppt-creator
+name: Publish OB-PPT-Creator
 on:
   push:
     branches: [main, master]
@@ -7,7 +7,7 @@ on:
 
 permissions: {}
 concurrency:
-  group: publish-arch-ppt-creator
+  group: publish-OB-PPT-Creator
   cancel-in-progress: false
 
 jobs:
@@ -34,7 +34,7 @@ jobs:
           set -euo pipefail
           version="$(cat VERSION)"
           [[ "$version" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
-          tag="arch-ppt-creator-$version"
+          tag="OB-PPT-Creator-$version"
           if git show-ref --quiet --verify "refs/tags/$tag"; then
             if [[ "$(git rev-list -1 "refs/tags/$tag")" != "$GITHUB_SHA" ]]; then
               echo "::error::This version belongs to a different commit. Increment VERSION."
@@ -42,7 +42,7 @@ jobs:
             fi
           else
             gh release create "$tag" "dist/$tag.zip" "dist/$tag.zip.sha256" \
-              --title "arch-ppt-creator $version" --target "$GITHUB_SHA" --latest \
+              --title "OB-PPT-Creator $version" --target "$GITHUB_SHA" --latest \
               --notes-file "releases/$version.md"
           fi
           check="$(mktemp -d)"

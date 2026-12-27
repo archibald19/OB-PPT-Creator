@@ -1,4 +1,4 @@
-# arch-ppt-creator
+# OB-PPT-Creator
 
 ![版本 v1.0.0 · ChatGPT · SVG 与 PNG](docs/images/badges.svg)
 
@@ -6,7 +6,7 @@
 
 可根据听众和汇报时长梳理提纲、精简文字，沿用已有 PowerPoint 母版。支持用可编辑图表展示趋势和组间差异，用矢量插图讲解临床流程和研究设计。
 
-[下载 v1.0.0 安装包](https://github.com/archibald19/ppt-creator/releases/download/arch-ppt-creator-v1.0.0/arch-ppt-creator-v1.0.0.zip) · [安装与调用](#安装与调用) · [协作指南](arch-ppt-creator/references/guide.md) · [发行说明](https://github.com/archibald19/ppt-creator/releases/tag/arch-ppt-creator-v1.0.0)
+[下载 v1.0.0 安装包](https://github.com/archibald19/OB-PPT-Creator/releases/download/OB-PPT-Creator-v1.0.0/OB-PPT-Creator-v1.0.0.zip) · [安装与调用](#安装与调用) · [协作指南](ob-ppt-creator/references/guide.md) · [发行说明](https://github.com/archibald19/OB-PPT-Creator/releases/tag/OB-PPT-Creator-v1.0.0)
 
 ## 五套配色
 
@@ -62,23 +62,25 @@
 
 ## 安装与调用
 
-1. 下载 [arch-ppt-creator-v1.0.0.zip](https://github.com/archibald19/ppt-creator/releases/download/arch-ppt-creator-v1.0.0/arch-ppt-creator-v1.0.0.zip)。
+1. 下载 [OB-PPT-Creator-v1.0.0.zip](https://github.com/archibald19/OB-PPT-Creator/releases/download/OB-PPT-Creator-v1.0.0/OB-PPT-Creator-v1.0.0.zip)。
 2. 在支持上传技能的 ChatGPT 账号中打开技能管理页，选择从电脑上传，直接选中 ZIP 文件。
-3. 在对话中输入 `@arch-ppt-creator`，说明听众、时长、用途和配色。已有模板或材料时可一并提供。
+3. 在对话中输入 `@`，选择 **OB-PPT-Creator**，说明听众、时长、用途和配色。已有模板或材料时可一并提供。
+
+若使用命令行，技能标识为 `ob-ppt-creator`，可通过 `$ob-ppt-creator` 调用。
 
 **学术会议汇报**
 
-> @arch-ppt-creator 请为妇幼保健专业人员准备一份 15 分钟的学术报告，采用 B 方案。先整理提纲，再用一页正文展示排版效果。
+> @OB-PPT-Creator 请为妇幼保健专业人员准备一份 15 分钟的学术报告，采用 B 方案。先整理提纲，再用一页正文展示排版效果。
 
 **科研项目答辩**
 
-> @arch-ppt-creator 请依据项目申请书制作答辩 PPT，重点讲清科学问题、创新点、研究基础和技术路线。请区分已完成的工作与计划开展的研究。
+> @OB-PPT-Creator 请依据项目申请书制作答辩 PPT，重点讲清科学问题、创新点、研究基础和技术路线。请区分已完成的工作与计划开展的研究。
 
 **医学矢量插图**
 
-> @arch-ppt-creator 请用宽版绘制多中心临床研究流程图，突出各中心的入组和数据核查环节，同时导出 SVG 和高清 PNG。
+> @OB-PPT-Creator 请用宽版绘制多中心临床研究流程图，突出各中心的入组和数据核查环节，同时导出 SVG 和高清 PNG。
 
-**离线图库**　解压安装包，在浏览器中打开 `arch-ppt-creator/assets/gallery.html`，即可选择配色、编辑示例文字和导出图形。
+**离线图库**　解压安装包，在浏览器中打开 `ob-ppt-creator/assets/gallery.html`，即可选择配色、编辑示例文字和导出图形。
 
 ## 版本信息
 

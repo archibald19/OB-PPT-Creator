@@ -130,7 +130,7 @@ const [cmd,...args]=process.argv.slice(2);
 function check(ok,reason){if(!ok) throw new Error(reason)}
 function files(){
  const page=fs.readFileSync(path.join(__dirname,'..','assets','gallery.html'),'utf8');
- const start='<script type="application/json" id="arch-ppt-creator-icons">',i=page.indexOf(start),end=page.indexOf('</script>',i);
+ const start='<script type="application/json" id="OB-PPT-Creator-icons">',i=page.indexOf(start),end=page.indexOf('</script>',i);
  check(i>=0&&end>i,'缺少 assets/gallery.html 的图标数据');
  const result=new Map(Object.entries(JSON.parse(page.slice(i+start.length,end))));
  check(result.size===32,'请检查配套通用图标库');

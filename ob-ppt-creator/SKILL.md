@@ -1,9 +1,10 @@
 ---
-name: arch-ppt-creator
-description: 制作和优化 arch-ppt-creator 风格的演示文稿、PPT、PowerPoint、研究汇报、会议授课、年度总结、项目答辩、报告提纲、统计图和 SVG 插图。遇到 arch-ppt-creator、深蓝＋砖红、腾云答辩、北大红＋学术蓝、宽版或窄版插图、同模板补页、五种配色预览时使用。适用于专业汇报和一般演讲，不限定机构与主题。
+name: ob-ppt-creator
+description: 制作和优化 OB-PPT-Creator 风格的演示文稿、PPT、PowerPoint、研究汇报、会议授课、年度总结、项目答辩、报告提纲、统计图和 SVG 插图。遇到 OB-PPT-Creator、深蓝＋砖红、腾云答辩、北大红＋学术蓝、宽版或窄版插图、同模板补页、五种配色预览时使用。适用于专业汇报和一般演讲，不限定机构与主题。
 ---
 
-# arch-ppt-creator
+
+# OB-PPT-Creator
 
 读取 [通用协作指南](references/guide.md)。以本次明确要求、指定模板或已核准版本、指南默认设置为优先顺序。不要让用户反复提供指南和图库。
 
@@ -29,5 +30,5 @@ node "$S" make 研究流程 窄版 labels.json flow.svg B
 node "$S" png flow.svg flow.png
 ```
 
-- 提供纯图片时给分组 SVG 和高清 PNG。脚本需要 Node.js，命令行转 PNG 需要 Inkscape，也可以直接使用离线 HTML。不合适的模板不硬套。要求分享时，分别复制 references/guide.md 和 assets/gallery.html，命名为 arch-ppt-creator.md 和 arch-ppt-creator.html。分享前确认没有嵌入用户材料。
+- 提供纯图片时给分组 SVG 和高清 PNG。脚本需要 Node.js，命令行转 PNG 需要 Inkscape，也可以直接使用离线 HTML。不合适的模板不硬套。要求分享时，分别复制 references/guide.md 和 assets/gallery.html，命名为 OB-PPT-Creator.md 和 OB-PPT-Creator.html。分享前确认没有嵌入用户材料。
 - 遵循当前环境的演示文稿编辑和交付规则，按指南第 6 节逐页渲染检查。核对章节、高亮、页码、字体、来源、图形边界、图片清晰度、敏感信息和修改范围，发现问题就修复复查。只交本次要求的内容，说明影响使用的假设或限制。

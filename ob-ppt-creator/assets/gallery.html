@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light"><title>arch-ppt-creator 演示文稿图形库</title>
+<meta name="color-scheme" content="light"><title>OB-PPT-Creator 演示文稿图形库</title>
 <style>
 *{box-sizing:border-box}
 :root{--main:#8B0012;--base:#234A73;--accent:#8B0012;--line:#BAD1E7;--bg:#EAF4FD;--nav:#8B0012;--stroke:#32699B;--paper:#f3f5f8}
@@ -84,7 +84,7 @@ summary{color:var(--base);font-weight:bold;cursor:pointer}
 @media(max-width:730px){#palettes{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#palettes button{padding:7px 9px}#tabs,.icons,.clin{grid-template-columns:repeat(3,minmax(0,1fr))}#fields,.specs{grid-template-columns:1fr}header>div,main,footer{width:94%}#tabs button{font-size:14px}header>div,nav,.bar,.work,.tool,.details{gap:9px}.work button,.opts button,.control button{font-size:13px;padding:5px 9px}.swatches{gap:7px}.swatches b{font-size:13px}#editor,#icons,#spec{padding:12px}h1{font-size:18px}h1 span{font-size:21px}.entry input{font-size:16px}}
 @media print{body{background:white}header,footer,#icons,#themer,#spec,#editor,.work,.tip,#tabs,.details{display:none}main,#stage{width:100%;max-width:none;box-shadow:none}*{print-color-adjust:exact}}
 </style></head>
-<body><header><div><h1><span>arch-ppt-creator</span>演示文稿图形库</h1><nav><a href="#themer">配色</a><a href="#studio">图形编辑</a><a href="#icons">图标下载</a><a href="#spec">排版规范</a></nav></div></header>
+<body><header><div><h1><span>OB-PPT-Creator</span>演示文稿图形库</h1><nav><a href="#themer">配色</a><a href="#studio">图形编辑</a><a href="#icons">图标下载</a><a href="#spec">排版规范</a></nav></div></header>
 <main><noscript>请用桌面浏览器打开本文件，并启用 JavaScript。</noscript>
 <section id="themer"><div class="bar"><h2>选择配色</h2><div id="swatches" class="swatches"></div></div><div id="palettes" role="group" aria-label="选择配色"></div></section>
 <section id="studio" aria-label="图形编辑">
@@ -117,8 +117,8 @@ summary{color:var(--base);font-weight:bold;cursor:pointer}
 <p><b>导出</b>将插图放进正文区域。标题、说明、导航、参考文献和页码在 PowerPoint 中单独设置。需要整页预览时可使用浏览器打印。</p>
 <p><b>字体兼容</b>本文件不嵌入商业字体。设备缺少指定字体时，浏览器会使用系统替代字体。请在播放设备上复核排版。</p>
 </div></section>
-</main><footer><div class="foot"><span>arch-ppt-creator　可离线使用，输入内容仅在本页处理。</span><a href="#themer">返回配色</a></div></footer>
-<script type="application/json" id="arch-ppt-creator-icons">{
+</main><footer><div class="foot"><span>OB-PPT-Creator　可离线使用，输入内容仅在本页处理。</span><a href="#themer">返回配色</a></div></footer>
+<script type="application/json" id="OB-PPT-Creator-icons">{
  "目标": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"2cm\" height=\"2cm\" viewBox=\"0 0 100 100\">\n<g stroke=\"#234A73\" stroke-width=\"3.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\">\n<circle cx=\"44\" cy=\"56\" r=\"34\" fill=\"#EAF4FD\"/>\n<circle cx=\"44\" cy=\"56\" r=\"23\" fill=\"#FFFFFF\" stroke=\"#32699B\"/>\n<circle cx=\"44\" cy=\"56\" r=\"12\" fill=\"#BAD1E7\"/>\n<circle cx=\"44\" cy=\"56\" r=\"3\" stroke=\"#A1342C\" fill=\"#A1342C\"/>\n<path d=\"M44 56L81 19\" stroke=\"#A1342C\"/>\n<path d=\"M66 34V22l13-13v12h12L78 34Z\" fill=\"#A1342C\" stroke=\"#A1342C\"/>\n</g>\n</svg>\n",
  "证据": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"2cm\" height=\"2cm\" viewBox=\"0 0 100 100\">\n<g stroke=\"#234A73\" stroke-width=\"3.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\">\n<path d=\"M24 18h-8a4 4 0 0 0-4 4v61a4 4 0 0 0 4 4h44a4 4 0 0 0 4-4v-5\" fill=\"#BAD1E7\"/>\n<path d=\"M26 10h34l15 15v49q0 4-4 4H26q-4 0-4-4V14q0-4 4-4Z\" fill=\"#FFFFFF\"/>\n<path d=\"M60 10v15h15\" fill=\"#BAD1E7\"/>\n<path d=\"M32 25h15M32 36h32M32 47h13M32 58h7\" stroke=\"#32699B\"/>\n<path d=\"M75 75 89 89\" stroke-width=\"3.4\"/>\n<circle cx=\"64\" cy=\"64\" r=\"18\" fill=\"#EAF4FD\"/>\n<path d=\"m56 64 6 6 11-13\" stroke=\"#A1342C\" stroke-width=\"3.4\"/>\n</g>\n</svg>\n",
  "趋势": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"2cm\" height=\"2cm\" viewBox=\"0 0 100 100\">\n<g stroke=\"#234A73\" stroke-width=\"3.1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\">\n<path d=\"M21 70 40 49 57 56 82 24v52H21Z\" fill=\"#EAF4FD\" stroke=\"none\"/>\n<path d=\"M12 13v73h76\"/>\n<path d=\"M12 29h5m-5 19h5m-5 19h5m15 19v-5m18 5v-5m18 5v-5\" stroke=\"#32699B\"/>\n<path d=\"M21 70 40 49 57 56\" stroke=\"#32699B\"/>\n<path d=\"M57 56 85 20m-14 2 14-2 1 14\" stroke=\"#A1342C\" stroke-width=\"3.4\"/>\n<g fill=\"#FFFFFF\">\n<circle cx=\"21\" cy=\"70\" r=\"4\"/>\n<circle cx=\"40\" cy=\"49\" r=\"4\"/>\n<circle cx=\"57\" cy=\"56\" r=\"4\"/>\n</g>\n</g>\n</svg>\n",
@@ -350,7 +350,7 @@ $('png').onclick=async()=>{
  finally{URL.revokeObjectURL(url)}
 };
 
-const iconBank=JSON.parse($('arch-ppt-creator-icons').textContent);
+const iconBank=JSON.parse($('OB-PPT-Creator-icons').textContent);
 let theme='B';
 function icons(){
  $('symbols').replaceChildren();$('clinic').replaceChildren();
@@ -401,7 +401,7 @@ function paletteArchive(){
  const end=new Uint8Array([80,75,5,6,0,0,0,0,...word(index.length),...word(index.length),...word(index.reduce((n,x)=>n+x.length,0),4),...word(offset,4),0,0]);
  return new Blob([...entries,...index,end],{type:'application/zip'});
 }
-$('bulk').onclick=()=>save(paletteArchive(),'arch-ppt-creator_'+theme+'_32枚图标.zip');
+$('bulk').onclick=()=>save(paletteArchive(),'OB-PPT-Creator_'+theme+'_32枚图标.zip');
 palette('B',true);
 
 </script></body></html>
