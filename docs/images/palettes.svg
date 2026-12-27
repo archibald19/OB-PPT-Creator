@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="690" viewBox="0 0 1240 690" role="img">
+<title>五套配色与同图换色示意</title><desc>内置配色的典型色值与应用示例。柱形和折线仅用于比较色彩。</desc>
+<rect x="0" y="0" width="1240" height="690" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1240" height="61" rx="0" fill="#F1F6FA"/>
+<text x="28" y="39" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="23" font-weight="700" fill="#234A73" text-anchor="start">方案与适用场景</text>
+<text x="562" y="39" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="23" font-weight="700" fill="#234A73" text-anchor="middle">代表色与色值</text>
+<text x="1030" y="39" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="23" font-weight="700" fill="#234A73" text-anchor="middle">同一图表的配色效果</text>
+<g id="palette-A">
+<rect x="27" y="92" width="56" height="63" rx="7" fill="#234A73"/>
+<text x="55" y="134" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="104" y="115" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="27" font-weight="700" fill="#234A73" text-anchor="start">深蓝＋砖红</text>
+<text x="104" y="153" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="400" fill="#000000" text-anchor="start">科研项目答辩</text>
+<rect x="324" y="81" width="148" height="53" rx="6" fill="#234A73"/>
+<text x="398" y="166" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">#234A73</text>
+<rect x="488" y="81" width="148" height="53" rx="6" fill="#32699B"/>
+<text x="562" y="166" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">#32699B</text>
+<rect x="652" y="81" width="148" height="53" rx="6" fill="#A1342C"/>
+<text x="726" y="166" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">#A1342C</text>
+<rect x="852" y="76" width="356" height="95" rx="8" fill="#EAF4FD"/>
+<path d="M872 102 L1188 102" fill="none" stroke="#BAD1E7" stroke-width="1.45"/>
+<path d="M872 127 L1188 127" fill="none" stroke="#BAD1E7" stroke-width="1.45"/>
+<path d="M872 152 L1188 152" fill="none" stroke="#BAD1E7" stroke-width="1.45"/>
+<rect x="879" y="127.1" width="32" height="25.9" rx="2" fill="#234A73"/>
+<rect x="933" y="120.8" width="32" height="32.2" rx="2" fill="#234A73"/>
+<rect x="987" y="130.6" width="32" height="22.4" rx="2" fill="#234A73"/>
+<rect x="1041" y="111.0" width="32" height="42.0" rx="2" fill="#234A73"/>
+<rect x="1095" y="119.4" width="32" height="33.6" rx="2" fill="#234A73"/>
+<rect x="1149" y="104.0" width="32" height="49.0" rx="2" fill="#A1342C"/>
+<polyline points="895,115.14 949,108.12 1003,119.04 1057,97.2 1111,106.56 1165,89.4" fill="none" stroke="#32699B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="895" cy="115.14" r="5.3" fill="#FFFFFF" stroke="#32699B" stroke-width="3.5"/>
+<circle cx="949" cy="108.12" r="5.3" fill="#FFFFFF" stroke="#32699B" stroke-width="3.5"/>
+<circle cx="1003" cy="119.04" r="5.3" fill="#FFFFFF" stroke="#32699B" stroke-width="3.5"/>
+<circle cx="1057" cy="97.2" r="5.3" fill="#FFFFFF" stroke="#32699B" stroke-width="3.5"/>
+<circle cx="1111" cy="106.56" r="5.3" fill="#FFFFFF" stroke="#32699B" stroke-width="3.5"/>
+<circle cx="1165" cy="89.4" r="5.3" fill="#FFFFFF" stroke="#A1342C" stroke-width="3.5"/></g>
+<g id="palette-B">
+<path d="M25 186 L1215 186" fill="none" stroke="#DAE3EA" stroke-width="1.7"/>
+<rect x="27" y="217" width="56" height="63" rx="7" fill="#8B0012"/>
+<text x="55" y="259" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">B</text>
+<text x="104" y="240" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="27" font-weight="700" fill="#8B0012" text-anchor="start">北大红＋学术蓝</text>
+<text x="104" y="278" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="400" fill="#000000" text-anchor="start">正式学术汇报</text>
+<rect x="324" y="206" width="148" height="53" rx="6" fill="#8B0012"/>
+<text x="398" y="291" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">#8B0012</text>
+<rect x="488" y="206" width="148" height="53" rx="6" fill="#234A73"/>
+<text x="562" y="291" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">#234A73</text>
+<rect x="652" y="206" width="148" height="53" rx="6" fill="#32699B"/>
+<text x="726" y="291" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">#32699B</text>
+<rect x="852" y="201" width="356" height="95" rx="8" fill="#EAF4FD"/>
+<path d="M872 227 L1188 227" fill="none" stroke="#BAD1E7" stroke-width="1.45"/>
+<path d="M872 252 L1188 252" fill="none" stroke="#BAD1E7" stroke-width="1.45"/>
+<path d="M872 277 L1188 277" fill="none" stroke="#BAD1E7" stroke-width="1.45"/>
+<rect x="879" y="252.1" width="32" height="25.9" rx="2" fill="#234A73"/>
+<rect x="933" y="245.8" width="32" height="32.2" rx="2" fill="#234A73"/>
+<rect x="987" y="255.6" width="32" height="22.4" rx="2" fill="#234A73"/>
+<rect x="1041" y="236.0" width="32" height="42.0" rx="2" fill="#234A73"/>
+<rect x="1095" y="244.4" width="32" height="33.6" rx="2" fill="#234A73"/>
+<rect x="1149" y="229.0" width="32" height="49.0" rx="2" fill="#8B0012"/>
+<polyline points="895,240.14 949,233.12 1003,244.04 1057,222.2 1111,231.56 1165,214.4" fill="none" stroke="#32699B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="895" cy="240.14" r="5.3" fill="#FFFFFF" stroke="#32699B" stroke-width="3.5"/>
+<circle cx="949" cy="233.12" r="5.3" fill="#FFFFFF" stroke="#32699B" stroke-width="3.5"/>
+<circle cx="1003" cy="244.04" r="5.3" fill="#FFFFFF" stroke="#32699B" stroke-width="3.5"/>
+<circle cx="1057" cy="222.2" r="5.3" fill="#FFFFFF" stroke="#32699B" stroke-width="3.5"/>
+<circle cx="1111" cy="231.56" r="5.3" fill="#FFFFFF" stroke="#32699B" stroke-width="3.5"/>
+<circle cx="1165" cy="214.4" r="5.3" fill="#FFFFFF" stroke="#8B0012" stroke-width="3.5"/></g>
+<g id="palette-C">
+<path d="M25 311 L1215 311" fill="none" stroke="#DAE3EA" stroke-width="1.7"/>
+<rect x="27" y="342" width="56" height="63" rx="7" fill="#8B0012"/>
+<text x="55" y="384" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">C</text>
+<text x="104" y="365" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="27" font-weight="700" fill="#8B0012" text-anchor="start">北大红＋高级灰</text>
+<text x="104" y="403" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="400" fill="#000000" text-anchor="start">年度工作总结</text>
+<rect x="324" y="331" width="148" height="53" rx="6" fill="#8B0012"/>
+<text x="398" y="416" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">#8B0012</text>
+<rect x="488" y="331" width="148" height="53" rx="6" fill="#414B57"/>
+<text x="562" y="416" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">#414B57</text>
+<rect x="652" y="331" width="148" height="53" rx="6" fill="#B58B50"/>
+<text x="726" y="416" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">#B58B50</text>
+<rect x="852" y="326" width="356" height="95" rx="8" fill="#F8F3EC"/>
+<path d="M872 352 L1188 352" fill="none" stroke="#D6C6AE" stroke-width="1.45"/>
+<path d="M872 377 L1188 377" fill="none" stroke="#D6C6AE" stroke-width="1.45"/>
+<path d="M872 402 L1188 402" fill="none" stroke="#D6C6AE" stroke-width="1.45"/>
+<rect x="879" y="377.1" width="32" height="25.9" rx="2" fill="#414B57"/>
+<rect x="933" y="370.8" width="32" height="32.2" rx="2" fill="#414B57"/>
+<rect x="987" y="380.6" width="32" height="22.4" rx="2" fill="#414B57"/>
+<rect x="1041" y="361.0" width="32" height="42.0" rx="2" fill="#414B57"/>
+<rect x="1095" y="369.4" width="32" height="33.6" rx="2" fill="#414B57"/>
+<rect x="1149" y="354.0" width="32" height="49.0" rx="2" fill="#8B0012"/>
+<polyline points="895,365.14 949,358.12 1003,369.04 1057,347.2 1111,356.56 1165,339.4" fill="none" stroke="#B58B50" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="895" cy="365.14" r="5.3" fill="#FFFFFF" stroke="#B58B50" stroke-width="3.5"/>
+<circle cx="949" cy="358.12" r="5.3" fill="#FFFFFF" stroke="#B58B50" stroke-width="3.5"/>
+<circle cx="1003" cy="369.04" r="5.3" fill="#FFFFFF" stroke="#B58B50" stroke-width="3.5"/>
+<circle cx="1057" cy="347.2" r="5.3" fill="#FFFFFF" stroke="#B58B50" stroke-width="3.5"/>
+<circle cx="1111" cy="356.56" r="5.3" fill="#FFFFFF" stroke="#B58B50" stroke-width="3.5"/>
+<circle cx="1165" cy="339.4" r="5.3" fill="#FFFFFF" stroke="#8B0012" stroke-width="3.5"/></g>
+<g id="palette-D">
+<path d="M25 436 L1215 436" fill="none" stroke="#DAE3EA" stroke-width="1.7"/>
+<rect x="27" y="467" width="56" height="63" rx="7" fill="#16466B"/>
+<text x="55" y="509" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">D</text>
+<text x="104" y="490" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="27" font-weight="700" fill="#16466B" text-anchor="start">医学蓝＋青绿</text>
+<text x="104" y="528" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="400" fill="#000000" text-anchor="start">临床教学</text>
+<rect x="324" y="456" width="148" height="53" rx="6" fill="#16466B"/>
+<text x="398" y="541" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">#16466B</text>
+<rect x="488" y="456" width="148" height="53" rx="6" fill="#168581"/>
+<text x="562" y="541" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">#168581</text>
+<rect x="652" y="456" width="148" height="53" rx="6" fill="#C46138"/>
+<text x="726" y="541" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">#C46138</text>
+<rect x="852" y="451" width="356" height="95" rx="8" fill="#E6F5F3"/>
+<path d="M872 477 L1188 477" fill="none" stroke="#A6D5D0" stroke-width="1.45"/>
+<path d="M872 502 L1188 502" fill="none" stroke="#A6D5D0" stroke-width="1.45"/>
+<path d="M872 527 L1188 527" fill="none" stroke="#A6D5D0" stroke-width="1.45"/>
+<rect x="879" y="502.1" width="32" height="25.9" rx="2" fill="#16466B"/>
+<rect x="933" y="495.8" width="32" height="32.2" rx="2" fill="#16466B"/>
+<rect x="987" y="505.6" width="32" height="22.4" rx="2" fill="#16466B"/>
+<rect x="1041" y="486.0" width="32" height="42.0" rx="2" fill="#16466B"/>
+<rect x="1095" y="494.4" width="32" height="33.6" rx="2" fill="#16466B"/>
+<rect x="1149" y="479.0" width="32" height="49.0" rx="2" fill="#C46138"/>
+<polyline points="895,490.14 949,483.12 1003,494.04 1057,472.2 1111,481.56 1165,464.4" fill="none" stroke="#168581" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="895" cy="490.14" r="5.3" fill="#FFFFFF" stroke="#168581" stroke-width="3.5"/>
+<circle cx="949" cy="483.12" r="5.3" fill="#FFFFFF" stroke="#168581" stroke-width="3.5"/>
+<circle cx="1003" cy="494.04" r="5.3" fill="#FFFFFF" stroke="#168581" stroke-width="3.5"/>
+<circle cx="1057" cy="472.2" r="5.3" fill="#FFFFFF" stroke="#168581" stroke-width="3.5"/>
+<circle cx="1111" cy="481.56" r="5.3" fill="#FFFFFF" stroke="#168581" stroke-width="3.5"/>
+<circle cx="1165" cy="464.4" r="5.3" fill="#FFFFFF" stroke="#C46138" stroke-width="3.5"/></g>
+<g id="palette-E">
+<path d="M25 561 L1215 561" fill="none" stroke="#DAE3EA" stroke-width="1.7"/>
+<rect x="27" y="592" width="56" height="63" rx="7" fill="#243B65"/>
+<text x="55" y="634" font-family="Arial, Liberation Sans, sans-serif" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">E</text>
+<text x="104" y="615" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="27" font-weight="700" fill="#243B65" text-anchor="start">靛蓝＋科技蓝</text>
+<text x="104" y="653" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="400" fill="#000000" text-anchor="start">医学技术交流</text>
+<rect x="324" y="581" width="148" height="53" rx="6" fill="#243B65"/>
+<text x="398" y="666" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">#243B65</text>
+<rect x="488" y="581" width="148" height="53" rx="6" fill="#347CC1"/>
+<text x="562" y="666" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">#347CC1</text>
+<rect x="652" y="581" width="148" height="53" rx="6" fill="#008F91"/>
+<text x="726" y="666" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">#008F91</text>
+<rect x="852" y="576" width="356" height="95" rx="8" fill="#EBF2FD"/>
+<path d="M872 602 L1188 602" fill="none" stroke="#BED1F1" stroke-width="1.45"/>
+<path d="M872 627 L1188 627" fill="none" stroke="#BED1F1" stroke-width="1.45"/>
+<path d="M872 652 L1188 652" fill="none" stroke="#BED1F1" stroke-width="1.45"/>
+<rect x="879" y="627.1" width="32" height="25.9" rx="2" fill="#243B65"/>
+<rect x="933" y="620.8" width="32" height="32.2" rx="2" fill="#243B65"/>
+<rect x="987" y="630.6" width="32" height="22.4" rx="2" fill="#243B65"/>
+<rect x="1041" y="611.0" width="32" height="42.0" rx="2" fill="#243B65"/>
+<rect x="1095" y="619.4" width="32" height="33.6" rx="2" fill="#243B65"/>
+<rect x="1149" y="604.0" width="32" height="49.0" rx="2" fill="#008F91"/>
+<polyline points="895,615.14 949,608.12 1003,619.04 1057,597.2 1111,606.56 1165,589.4" fill="none" stroke="#347CC1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="895" cy="615.14" r="5.3" fill="#FFFFFF" stroke="#347CC1" stroke-width="3.5"/>
+<circle cx="949" cy="608.12" r="5.3" fill="#FFFFFF" stroke="#347CC1" stroke-width="3.5"/>
+<circle cx="1003" cy="619.04" r="5.3" fill="#FFFFFF" stroke="#347CC1" stroke-width="3.5"/>
+<circle cx="1057" cy="597.2" r="5.3" fill="#FFFFFF" stroke="#347CC1" stroke-width="3.5"/>
+<circle cx="1111" cy="606.56" r="5.3" fill="#FFFFFF" stroke="#347CC1" stroke-width="3.5"/>
+<circle cx="1165" cy="589.4" r="5.3" fill="#FFFFFF" stroke="#008F91" stroke-width="3.5"/></g>
+</svg>

@@ -1,0 +1,688 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="957" viewBox="0 0 1240 957" role="img">
+<title>妇幼卫生与科研图标库 · 32 个 SVG 图标</title><desc>孕妇、双胎、产科医生、医院、产检记录、血压、检验、超声、用药、胎儿生长、风险预测、临床随访、人工智能、时序模型、循证知识、数据保护、多中心验证、研究评价、知情同意、医生审核、目标、证据、趋势、对照、团队、计划、流程、核查、创新、成果、教学、决策</desc>
+<rect x="0" y="0" width="1240" height="957" rx="0" fill="#FFFFFF"/>
+<g id="group-0">
+<rect x="27" y="26" width="6" height="25" rx="2" fill="#8B0012"/>
+<text x="47" y="48" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="26" font-weight="700" fill="#234A73" text-anchor="start">妇幼卫生</text>
+<path d="M163 38 L598 38" fill="none" stroke="#C7DCEA" stroke-width="2"/>
+<g id="icon-0" transform="translate(98.000 126.000) scale(0.0747722) translate(-484.53300 -771.90100)"><title>孕妇</title><g stroke-linejoin="round" stroke-linecap="round"><g stroke="#234A73" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#243B5A" d="M307 65 C330 -11 454 3 460 88 Q477 93 475 118 L329 225 L308 211 C233 201 236 98 307 65Z"/>
+<path fill="#182F4D" stroke="none" d="M305 62 Q311 119 341 137 Q297 123 298 72Z"/>
+<path fill="#BAD1E7" d="M328 223 C273 179 460 33 473 115 L475 134Z"/>
+<path fill="#243B5A" d="M328 224 C395 84 601 85 681 223 C754 281 735 374 654 420 L522 476 Q282 491 283 328 C283 294 300 257 328 224Z"/>
+<path fill="#FFCBAA" d="M391 406 Q376 479 337 565 L511 688 L550 623 Q495 589 470 577 Q470 561 479 532 C538 576 571 557 621 502 Q639 483 647 456 Q650 441 669 407 Q711 341 665 251 Q628 330 487 365 L451 374 C452 319 400 306 377 340 Q351 376 391 406Z"/>
+<path d="M398 348 Q426 344 426 380 M415 377 Q397 385 406 401" fill="none" stroke="#A36F54" stroke-width="8"/>
+<path fill="#243B5A" stroke="none" d="M482 358 Q399 452 435 561 Q414 494 509 360Z"/>
+<path d="M373 395 Q387 434 417 430" fill="none" stroke-width="8"/>
+<path d="M447 499 Q459 523 480 538 L486 528Z M468 553 Q458 580 470 602 L480 555Z" fill="#234A73" stroke="none"/>
+<path d="M445 315 C500 306 563 272 601 239 C581 284 509 315 445 315Z" stroke="none" fill="#182F4D"/>
+<path d="M555 357 Q588 349 613 369 M657 385 Q671 382 678 390" stroke-width="9" fill="none"/>
+<path d="M541 397 Q559 423 586 421 M630 433 Q645 446 657 443" stroke-width="12" fill="none"/>
+<path d="M614 451 Q612 461 618 471 Q621 485 600 486" fill="none" stroke="#935D44" stroke-width="7"/>
+<path d="M546 488 Q562 514 585 506" fill="none" stroke="#C24D44" stroke-width="9"/>
+<path d="M499 439 l18 -15 M513 448 l18 -15 M527 452 l14 -12" fill="none" stroke-width="9" stroke="#F7A08B"/>
+<path d="M291 596 Q316 563 339 556 C404 567 423 610 497 602 Q581 623 610 700 Q689 760 649 838 L715 943 C819 1039 823 1192 734 1287 L783 1454 Q772 1476 718 1487 Q717 1504 669 1510 Q512 1543 346 1517 Q329 1515 327 1504 Q176 1492 172 1450 Q199 1273 279 1123 L333 915 L291 596Z" fill="#EAF4FD"/>
+<path d="M329 1503 Q331 1397 370 1265 Q340 1410 345 1517 Q329 1515 329 1503Z M693 1331 Q718 1433 719 1489 L707 1494Z M263 1396 Q276 1260 333 1164 Q285 1297 263 1396Z" fill="#32699B" stroke="none"/>
+<path d="M315 1501 Q227 1493 178 1456 Q203 1291 277 1133 L363 1215 Q314 1397 315 1501Z" fill="#B4D7F4" stroke="none"/>
+<path d="M296 592 C345 539 329 540 387 578 Q475 644 499 648 C529 644 498 595 471 578 C524 602 588 636 568 678 Q545 700 499 657 C488 711 444 715 384 660Z" fill="#BAD1E7"/>
+<path d="M326 972 Q469 881 615 882" fill="none" stroke-width="11"/>
+<path d="M391 936 Q402 903 398 852 Q408 910 399 932Z M439 914 Q457 879 457 849 Q466 885 451 910Z M509 869 Q562 835 577 810 Q560 851 509 869Z M375 1047 Q377 984 417 940 Q390 998 375 1047Z M433 1095 Q419 997 467 918 Q443 993 433 1095Z M702 1275 Q744 1208 755 1157 Q748 1231 711 1277Z" stroke="none" fill="#234A73"/>
+<path fill="#FFCBAA" d="M521 892 C547 859 603 812 646 835 L697 859 Q742 887 727 950 Q708 930 690 922 C654 918 626 925 595 934 Q579 939 574 928 Q550 937 544 924 Q520 925 531 904 Q516 903 521 892Z"/>
+<path d="M530 905 Q576 865 610 856 M542 925 Q575 894 626 876 M572 928 Q609 908 644 898 M676 923 Q697 924 702 913" stroke-width="7" fill="none"/>
+<path d="M216 835 L215 1019 C214 1114 461 1316 562 1345 C594 1356 650 1347 672 1325 Q714 1317 713 1291 Q730 1272 707 1264 Q652 1278 619 1269 C665 1271 681 1248 647 1240 Q557 1213 510 1236 C491 1247 392 1087 324 1007 L343 839Z" fill="#FFCBAA"/>
+<path d="M584 1262 Q643 1281 705 1265 M617 1306 Q686 1306 713 1288 M596 1328 Q643 1331 675 1322" fill="none" stroke-width="7.5"/>
+<path d="M385 658 C329 593 293 573 242 628 C205 676 181 791 188 832 L192 868 L211 871 Q276 833 346 872 L366 860 Q380 797 368 713" fill="#EAF4FD"/>
+<path d="M187 828 Q265 775 366 831 Q364 864 355 879 Q272 822 193 875Z" fill="#BAD1E7"/>
+<path d="M680 1047 C645 1006 612 1071 685 1099 C757 1036 691 1005 680 1047Z" fill="#B63731" stroke="none"/>
+</g>
+</g></g>
+<text x="98" y="220" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">孕妇</text>
+<g id="icon-1" transform="translate(241.000 126.000) scale(0.3736192) translate(0.00000 0.00000)"><title>双胎</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<circle cx="0" cy="0" r="135" fill="#EAF4FD" stroke="none" stroke-width="0"/>
+<g transform="translate(-54 1) scale(1)">
+<g transform="rotate(-12)">
+<g transform="translate(0 0) scale(1.02)">
+<path d="M-35 -5 C-62 17 -39 72 0 78 C42 74 57 15 34 -4 Z" fill="#B4D7F4" stroke="#234A73" stroke-width="4.4"/>
+<path d="M-41 4 Q-12 15 21 68 M41 6 Q19 26 1 39" fill="none" stroke="#234A73" stroke-width="4.2"/>
+<circle cx="0" cy="-20" r="42" fill="#FFFFFF" stroke="#234A73" stroke-width="4.5"/>
+<circle cx="0" cy="-20" r="34" fill="#FFE1CD" stroke="#234A73" stroke-width="3.3"/>
+<path d="M-18 -16 Q-13 -11 -8 -16 M9 -16 Q14 -11 18 -16 M-4 -5 Q0 0 5 -5" fill="none" stroke="#234A73" stroke-width="2.9"/>
+<path d="M-8 -51 Q6 -50 4 -42 Q-1 -35 -7 -43" fill="none" stroke="#234A73" stroke-width="3.2"/>
+</g>
+</g>
+</g>
+<g transform="translate(54 1) scale(1)">
+<g transform="rotate(12)">
+<g transform="translate(0 0) scale(1.02)">
+<path d="M-35 -5 C-62 17 -39 72 0 78 C42 74 57 15 34 -4 Z" fill="#FDE6DE" stroke="#234A73" stroke-width="4.4"/>
+<path d="M-41 4 Q-12 15 21 68 M41 6 Q19 26 1 39" fill="none" stroke="#234A73" stroke-width="4.2"/>
+<circle cx="0" cy="-20" r="42" fill="#FFFFFF" stroke="#234A73" stroke-width="4.5"/>
+<circle cx="0" cy="-20" r="34" fill="#FFE1CD" stroke="#234A73" stroke-width="3.3"/>
+<path d="M-18 -16 Q-13 -11 -8 -16 M9 -16 Q14 -11 18 -16 M-4 -5 Q0 0 5 -5" fill="none" stroke="#234A73" stroke-width="2.9"/>
+<path d="M-8 -51 Q6 -50 4 -42 Q-1 -35 -7 -43" fill="none" stroke="#234A73" stroke-width="3.2"/>
+</g>
+</g>
+</g>
+<g transform="translate(0 -86) scale(1)">
+<path d="M0 -2 C-32 -34 -44 5 0 25 C44 5 32 -34 0 -2Z" fill="#8B0012" stroke="none" stroke-width="0"/>
+</g>
+</g>
+</g></g>
+<text x="241" y="220" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">双胎</text>
+<g id="icon-2" transform="translate(384.000 126.000) scale(0.3560849) translate(0.00000 -24.02600)"><title>产科医生</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<path d="M-65 6 Q-86 -65 -44 -104 C-10 -133 59 -123 70 -66 Q80 -23 73 21 Q64 48 35 47 H-32 Q-64 43 -65 6Z" stroke="#234A73" stroke-width="5.5" fill="#234A73"/>
+<path d="M-31 32 L-33 61 L-90 79 C-115 86 -125 101 -128 139 V165 H129 V139 Q126 91 96 80 L33 61 L30 32Z" stroke="#234A73" stroke-width="5" fill="#FFE1CE"/>
+<ellipse cx="-55" cy="-7" rx="11" ry="16" fill="#FFE1CE" stroke="#234A73" stroke-width="4"/>
+<ellipse cx="55" cy="-7" rx="11" ry="16" fill="#FFE1CE" stroke="#234A73" stroke-width="4"/>
+<path d="M-54 -43 Q-19 -44 -5 -73 Q13 -46 54 -41 V-9 C54 23 31 51 0 51 C-30 51 -54 23 -54 -9Z" stroke="#234A73" stroke-width="5" fill="#FFE8D9"/>
+<circle cx="-22" cy="-8" r="3.8" fill="#234A73" stroke="none" stroke-width="0"/>
+<circle cx="22" cy="-8" r="3.8" fill="#234A73" stroke="none" stroke-width="0"/>
+<path d="M-11 18 Q0 29 11 18" stroke="#8B0012" stroke-width="3.7" fill="none"/>
+<path d="M-36 61 Q-2 101 36 61 L39 155 H-39Z" stroke="#234A73" stroke-width="4.2" fill="#BAD1E7"/>
+<path d="M-34 57 L-92 78 Q-126 88 -129 138 V168 H129 V138 Q126 88 92 78 L34 57 L0 147 Z" stroke="#234A73" stroke-width="5.2" fill="#FFFFFF"/>
+<path d="M-35 58 L-63 89 L-41 100 L-56 114 L-17 152 M35 58 L63 89 L41 100 L56 114 L17 152" stroke="#32699B" stroke-width="4.2" fill="none"/>
+<path d="M-49 66 Q-81 67 -80 101 M49 66 Q81 64 80 112" stroke="#234A73" stroke-width="4" fill="none"/>
+<path d="M-80 97 Q-100 96 -99 116 L-96 137 H-88 M-79 97 Q-60 98 -60 114 L-62 137 H-70" stroke="#234A73" stroke-width="4" fill="none"/>
+<circle cx="80" cy="122" r="13" fill="#FFFFFF" stroke="#234A73" stroke-width="4.5"/>
+<circle cx="80" cy="122" r="6.2" fill="#32699B" stroke="none" stroke-width="0"/>
+</g>
+</g></g>
+<text x="384" y="220" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">产科医生</text>
+<g id="icon-3" transform="translate(527.000 126.000) scale(0.6783626) translate(0.00000 2.00000)"><title>医院</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<rect x="-65" y="-17" width="130" height="70" rx="5" fill="#EAF4FD" stroke="#234A73" stroke-width="6"/>
+<rect x="-32" y="-58" width="64" height="111" rx="5" fill="#FFFFFF" stroke="#234A73" stroke-width="6"/>
+<path d="M-13 -32 L13 -32" stroke="#8B0012" stroke-width="8.84" fill="none"/>
+<path d="M0 -45 L0 -19" stroke="#8B0012" stroke-width="8.84" fill="none"/>
+<path d="M-53 0 L-45 0" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M-53 19 L-45 19" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M-53 38 L-45 38" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M45 0 L53 0" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M45 19 L53 19" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M45 38 L53 38" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<rect x="-17" y="-7" width="8" height="8" rx="1" fill="#32699B" stroke="none" stroke-width="0"/>
+<rect x="-17" y="9" width="8" height="8" rx="1" fill="#32699B" stroke="none" stroke-width="0"/>
+<rect x="9" y="-7" width="8" height="8" rx="1" fill="#32699B" stroke="none" stroke-width="0"/>
+<rect x="9" y="9" width="8" height="8" rx="1" fill="#32699B" stroke="none" stroke-width="0"/>
+<rect x="-12" y="29" width="24" height="24" rx="2" fill="#B4D7F4" stroke="#234A73" stroke-width="4"/>
+<path d="M-72 54 L72 54" stroke="#234A73" stroke-width="6" fill="none"/>
+</g>
+</g></g>
+<text x="527" y="220" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">医院</text></g>
+<g id="group-1">
+<rect x="639" y="26" width="6" height="25" rx="2" fill="#8B0012"/>
+<text x="659" y="48" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="26" font-weight="700" fill="#234A73" text-anchor="start">产前保健</text>
+<path d="M775 38 L1210 38" fill="none" stroke="#C7DCEA" stroke-width="2"/>
+<g id="icon-4" transform="translate(710.000 126.000) scale(0.6909397) translate(0.00000 0.00000)"><title>产检记录</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<circle cx="0" cy="0" r="73" fill="#EAF4FD" stroke="none" stroke-width="0"/>
+<rect x="-44" y="-48" width="85" height="101" rx="8" fill="#FFFFFF" stroke="#234A73" stroke-width="5.5"/>
+<rect x="-25" y="-56" width="48" height="22" rx="6" fill="#B4D7F4" stroke="#234A73" stroke-width="4.5"/>
+<path d="M-28 -14 l7 6 9 -11" fill="none" stroke="#8B0012" stroke-width="4.4"/>
+<path d="M-3 -14 L24 -14" fill="none" stroke="#32699B" stroke-width="4.6"/>
+<path d="M-28 7 l7 6 9 -11" fill="none" stroke="#8B0012" stroke-width="4.4"/>
+<path d="M-3 7 L24 7" fill="none" stroke="#32699B" stroke-width="4.6"/>
+<path d="M-28 28 l7 6 9 -11" fill="none" stroke="#8B0012" stroke-width="4.4"/>
+<path d="M-3 28 L24 28" fill="none" stroke="#32699B" stroke-width="4.6"/>
+</g>
+</g></g>
+<text x="710" y="220" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">产检记录</text>
+<g id="icon-5" transform="translate(853.000 126.000) scale(1.1989528) translate(-2.00000 -7.74400)"><title>血压</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<rect x="-32" y="-22" width="35" height="43" rx="6" fill="#EAF4FD" stroke="#234A73" stroke-width="3.7"/>
+<path d="M-23 -21 L-23 20" stroke="#234A73" stroke-width="3.2" fill="none"/>
+<path d="M-11 10 V23 C-11 44 19 41 19 22 V14" stroke="#234A73" stroke-width="3.6" fill="none"/>
+<circle cx="18" cy="-4" r="18" fill="#FFFFFF" stroke="#234A73" stroke-width="3.7"/>
+<path d="M7 -7 A11 11 0 0 1 29 -7" stroke="#32699B" stroke-width="2.5" fill="none"/>
+<path d="M18 -3 L25 -10" stroke="#8B0012" stroke-width="3.2" fill="none"/>
+<circle cx="18" cy="-3" r="3.3" fill="#234A73" stroke="none" stroke-width="0"/>
+</g>
+</g></g>
+<text x="853" y="220" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">血压</text>
+<g id="icon-6" transform="translate(996.000 126.000) scale(1.4335450) translate(-0.00050 1.37450)"><title>检验</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<g transform="translate(-14 -3) scale(1)">
+<path d="M-9 -23 V17 A9 9 0 0 0 9 17 V-23Z" stroke="#234A73" stroke-width="3.5" fill="#FFFFFF"/>
+<path d="M-6 0 Q0 -4 6 0 V16 A6 6 0 0 1 -6 16Z" stroke="none" stroke-width="0" fill="#8B0012"/>
+<rect x="-12" y="-29" width="24" height="8" rx="2" fill="#EAF4FD" stroke="#234A73" stroke-width="3"/>
+<path d="M3 -11 L9 -11" stroke="#234A73" stroke-width="2.5" fill="none"/>
+</g>
+<g transform="translate(14 3) scale(1)">
+<path d="M-9 -23 V17 A9 9 0 0 0 9 17 V-23Z" stroke="#234A73" stroke-width="3.5" fill="#FFFFFF"/>
+<path d="M-6 0 Q0 -4 6 0 V16 A6 6 0 0 1 -6 16Z" stroke="none" stroke-width="0" fill="#32699B"/>
+<rect x="-12" y="-29" width="24" height="8" rx="2" fill="#EAF4FD" stroke="#234A73" stroke-width="3"/>
+<path d="M3 -11 L9 -11" stroke="#234A73" stroke-width="2.5" fill="none"/>
+</g>
+</g>
+</g></g>
+<text x="996" y="220" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">检验</text>
+<g id="icon-7" transform="translate(1139.000 126.000) scale(1.2369052) translate(0.00000 -1.25000)"><title>超声</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<rect x="-33" y="-27" width="66" height="46" rx="6" fill="#EAF4FD" stroke="#234A73" stroke-width="3.5"/>
+<rect x="-27" y="-21" width="54" height="34" rx="2" fill="#234A73" stroke="none" stroke-width="0"/>
+<path d="M-2 -18 L-20 4 Q0 18 20 4 L2 -18 Z" stroke="none" stroke-width="0" fill="#BAD1E7"/>
+<path d="M-10 3 Q-7 -6 0 -3 Q7 0 10 6" stroke="#FFFFFF" stroke-width="3" fill="none"/>
+<path d="M0 20 L0 28" stroke="#234A73" stroke-width="4.5" fill="none"/>
+<path d="M-16 29 L16 29" stroke="#234A73" stroke-width="4.5" fill="none"/>
+</g>
+</g></g>
+<text x="1139" y="220" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">超声</text></g>
+<g id="group-2">
+<rect x="27" y="263" width="6" height="25" rx="2" fill="#8B0012"/>
+<text x="47" y="285" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="26" font-weight="700" fill="#234A73" text-anchor="start">临床诊疗</text>
+<path d="M163 275 L598 275" fill="none" stroke="#C7DCEA" stroke-width="2"/>
+<g id="icon-8" transform="translate(98.000 363.000) scale(0.4896951) translate(0.00000 0.00000)"><title>用药</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<circle cx="0" cy="0" r="103" fill="#EAF4FD" stroke="none" stroke-width="0"/>
+<rect x="-64" y="-54" width="74" height="121" rx="11" fill="#FFFFFF" stroke="#234A73" stroke-width="5.5"/>
+<rect x="-58" y="-72" width="62" height="24" rx="5" fill="#EAF4FD" stroke="#234A73" stroke-width="5.5"/>
+<rect x="-64" y="-26" width="74" height="45" rx="1" fill="#B4D7F4" stroke="#234A73" stroke-width="3.4"/>
+<path d="M-41 -3 H-13 M-27 -17 V11" fill="none" stroke="#8B0012" stroke-width="6.3"/>
+<g transform="translate(41 25) scale(0.91)">
+<g transform="rotate(-40)">
+<rect x="-50" y="-19" width="100" height="38" rx="19" fill="#FFFFFF" stroke="#234A73" stroke-width="5.2"/>
+<path d="M0 -18 H31 Q48 -18 48 0 Q48 18 31 18 H0Z" fill="#B4D7F4" stroke="#234A73" stroke-width="2.4"/>
+<path d="M0 -18 L0 18" fill="none" stroke="#234A73" stroke-width="4.1"/>
+</g>
+</g>
+<g transform="translate(44 62) scale(0.72)">
+<g transform="rotate(16)">
+<rect x="-50" y="-19" width="100" height="38" rx="19" fill="#FFFFFF" stroke="#234A73" stroke-width="5.2"/>
+<path d="M0 -18 H31 Q48 -18 48 0 Q48 18 31 18 H0Z" fill="#B4D7F4" stroke="#234A73" stroke-width="2.4"/>
+<path d="M0 -18 L0 18" fill="none" stroke="#234A73" stroke-width="4.1"/>
+</g>
+</g>
+</g>
+</g></g>
+<text x="98" y="457" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">用药</text>
+<g id="icon-9" transform="translate(241.000 363.000) scale(0.3736192) translate(0.00000 0.00000)"><title>胎儿生长</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<circle cx="0" cy="0" r="135" fill="#EAF4FD" stroke="none" stroke-width="0"/>
+<rect x="-98" y="-79" width="193" height="155" rx="11" fill="#FFFFFF" stroke="#234A73" stroke-width="6"/>
+<path d="M-78 -38 H75 M-78 -1 H75 M-78 37 H75 M-38 -56 V57 M0 -56 V57 M38 -56 V57" fill="none" stroke="#EAF4FD" stroke-width="3"/>
+<path d="M-76 16 C-13 13 -34 -57 73 -60 L73 -12 C-5 -8 0 60 -76 59Z" fill="#B4D7F4" stroke="none" stroke-width="0"/>
+<path d="M-76 16 C-13 13 -34 -57 73 -60 M-76 59 C0 60 -5 -8 73 -12" fill="none" stroke="#32699B" stroke-width="4"/>
+<path d="M-76 38 C-8 31 -18 -32 73 -37" fill="none" stroke="#8B0012" stroke-width="5.2"/>
+<circle cx="-57" cy="34" r="5.5" fill="#8B0012" stroke="none" stroke-width="0"/>
+<circle cx="-13" cy="6" r="5.5" fill="#8B0012" stroke="none" stroke-width="0"/>
+<circle cx="20" cy="-23" r="5.5" fill="#8B0012" stroke="none" stroke-width="0"/>
+<circle cx="58" cy="-37" r="5.5" fill="#8B0012" stroke="none" stroke-width="0"/>
+<g transform="translate(58 54) scale(0.96)">
+<circle cx="0" cy="0" r="40" fill="#FFFFFF" stroke="#234A73" stroke-width="5.5"/>
+<path d="M28 29 L55 56" fill="none" stroke="#234A73" stroke-width="12"/>
+<path d="M-22 10 Q-7 11 1 -1 T24 -14" fill="none" stroke="#32699B" stroke-width="5"/>
+<circle cx="2" cy="-2" r="5.2" fill="#8B0012" stroke="none" stroke-width="0"/>
+</g>
+</g>
+</g></g>
+<text x="241" y="457" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">胎儿生长</text>
+<g id="icon-10" transform="translate(384.000 363.000) scale(0.4896951) translate(0.00000 0.00000)"><title>风险预测</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<circle cx="0" cy="0" r="103" fill="#EAF4FD" stroke="none" stroke-width="0"/>
+<rect x="-72" y="-62" width="142" height="116" rx="12" fill="#FFFFFF" stroke="#234A73" stroke-width="6"/>
+<path d="M-54 -42 V37 H51" fill="none" stroke="#32699B" stroke-width="4.8"/>
+<path d="M-54 3 H51 M-54 -19 H51" fill="none" stroke="#BAD1E7" stroke-width="2.4"/>
+<path d="M-49 26 L-24 8 L5 15 L30 -7 L54 -27" fill="none" stroke="#8B0012" stroke-width="5.4"/>
+<circle cx="-49" cy="26" r="4.2" fill="#8B0012" stroke="none" stroke-width="0"/>
+<circle cx="-24" cy="8" r="4.2" fill="#8B0012" stroke="none" stroke-width="0"/>
+<circle cx="5" cy="15" r="4.2" fill="#8B0012" stroke="none" stroke-width="0"/>
+<circle cx="30" cy="-7" r="4.2" fill="#8B0012" stroke="none" stroke-width="0"/>
+<circle cx="54" cy="-27" r="4.2" fill="#8B0012" stroke="none" stroke-width="0"/>
+<circle cx="65" cy="45" r="32" fill="#FFFFFF" stroke="#234A73" stroke-width="5.4"/>
+<path d="M65 27 V45 L78 54" fill="none" stroke="#234A73" stroke-width="4.7"/>
+</g>
+</g></g>
+<text x="384" y="457" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">风险预测</text>
+<g id="icon-11" transform="translate(527.000 363.000) scale(0.3821106) translate(0.00000 0.00000)"><title>临床随访</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<circle cx="0" cy="0" r="132" fill="#EAF4FD" stroke="none" stroke-width="0"/>
+<g transform="translate(-49 -122) scale(0.157)">
+<g transform="translate(-480 0) scale(1)">
+<g stroke="#234A73" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#243B5A" d="M307 65 C330 -11 454 3 460 88 Q477 93 475 118 L329 225 L308 211 C233 201 236 98 307 65Z"/>
+<path fill="#182F4D" stroke="none" d="M305 62 Q311 119 341 137 Q297 123 298 72Z"/>
+<path fill="#BAD1E7" d="M328 223 C273 179 460 33 473 115 L475 134Z"/>
+<path fill="#243B5A" d="M328 224 C395 84 601 85 681 223 C754 281 735 374 654 420 L522 476 Q282 491 283 328 C283 294 300 257 328 224Z"/>
+<path fill="#FFCBAA" d="M391 406 Q376 479 337 565 L511 688 L550 623 Q495 589 470 577 Q470 561 479 532 C538 576 571 557 621 502 Q639 483 647 456 Q650 441 669 407 Q711 341 665 251 Q628 330 487 365 L451 374 C452 319 400 306 377 340 Q351 376 391 406Z"/>
+<path d="M398 348 Q426 344 426 380 M415 377 Q397 385 406 401" fill="none" stroke="#A36F54" stroke-width="8"/>
+<path fill="#243B5A" stroke="none" d="M482 358 Q399 452 435 561 Q414 494 509 360Z"/>
+<path d="M373 395 Q387 434 417 430" fill="none" stroke-width="8"/>
+<path d="M447 499 Q459 523 480 538 L486 528Z M468 553 Q458 580 470 602 L480 555Z" fill="#234A73" stroke="none"/>
+<path d="M445 315 C500 306 563 272 601 239 C581 284 509 315 445 315Z" stroke="none" fill="#182F4D"/>
+<path d="M555 357 Q588 349 613 369 M657 385 Q671 382 678 390" stroke-width="9" fill="none"/>
+<path d="M541 397 Q559 423 586 421 M630 433 Q645 446 657 443" stroke-width="12" fill="none"/>
+<path d="M614 451 Q612 461 618 471 Q621 485 600 486" fill="none" stroke="#935D44" stroke-width="7"/>
+<path d="M546 488 Q562 514 585 506" fill="none" stroke="#C24D44" stroke-width="9"/>
+<path d="M499 439 l18 -15 M513 448 l18 -15 M527 452 l14 -12" fill="none" stroke-width="9" stroke="#F7A08B"/>
+<path d="M291 596 Q316 563 339 556 C404 567 423 610 497 602 Q581 623 610 700 Q689 760 649 838 L715 943 C819 1039 823 1192 734 1287 L783 1454 Q772 1476 718 1487 Q717 1504 669 1510 Q512 1543 346 1517 Q329 1515 327 1504 Q176 1492 172 1450 Q199 1273 279 1123 L333 915 L291 596Z" fill="#EAF4FD"/>
+<path d="M329 1503 Q331 1397 370 1265 Q340 1410 345 1517 Q329 1515 329 1503Z M693 1331 Q718 1433 719 1489 L707 1494Z M263 1396 Q276 1260 333 1164 Q285 1297 263 1396Z" fill="#32699B" stroke="none"/>
+<path d="M315 1501 Q227 1493 178 1456 Q203 1291 277 1133 L363 1215 Q314 1397 315 1501Z" fill="#B4D7F4" stroke="none"/>
+<path d="M296 592 C345 539 329 540 387 578 Q475 644 499 648 C529 644 498 595 471 578 C524 602 588 636 568 678 Q545 700 499 657 C488 711 444 715 384 660Z" fill="#BAD1E7"/>
+<path d="M326 972 Q469 881 615 882" fill="none" stroke-width="11"/>
+<path d="M391 936 Q402 903 398 852 Q408 910 399 932Z M439 914 Q457 879 457 849 Q466 885 451 910Z M509 869 Q562 835 577 810 Q560 851 509 869Z M375 1047 Q377 984 417 940 Q390 998 375 1047Z M433 1095 Q419 997 467 918 Q443 993 433 1095Z M702 1275 Q744 1208 755 1157 Q748 1231 711 1277Z" stroke="none" fill="#234A73"/>
+<path fill="#FFCBAA" d="M521 892 C547 859 603 812 646 835 L697 859 Q742 887 727 950 Q708 930 690 922 C654 918 626 925 595 934 Q579 939 574 928 Q550 937 544 924 Q520 925 531 904 Q516 903 521 892Z"/>
+<path d="M530 905 Q576 865 610 856 M542 925 Q575 894 626 876 M572 928 Q609 908 644 898 M676 923 Q697 924 702 913" stroke-width="7" fill="none"/>
+<path d="M216 835 L215 1019 C214 1114 461 1316 562 1345 C594 1356 650 1347 672 1325 Q714 1317 713 1291 Q730 1272 707 1264 Q652 1278 619 1269 C665 1271 681 1248 647 1240 Q557 1213 510 1236 C491 1247 392 1087 324 1007 L343 839Z" fill="#FFCBAA"/>
+<path d="M584 1262 Q643 1281 705 1265 M617 1306 Q686 1306 713 1288 M596 1328 Q643 1331 675 1322" fill="none" stroke-width="7.5"/>
+<path d="M385 658 C329 593 293 573 242 628 C205 676 181 791 188 832 L192 868 L211 871 Q276 833 346 872 L366 860 Q380 797 368 713" fill="#EAF4FD"/>
+<path d="M187 828 Q265 775 366 831 Q364 864 355 879 Q272 822 193 875Z" fill="#BAD1E7"/>
+<path d="M680 1047 C645 1006 612 1071 685 1099 C757 1036 691 1005 680 1047Z" fill="#B63731" stroke="none"/>
+</g>
+</g>
+</g>
+<g transform="translate(66 29) scale(0.89)">
+<rect x="-58" y="-101" width="116" height="202" rx="16" fill="#B4D7F4" stroke="#234A73" stroke-width="7"/>
+<rect x="-49" y="-86" width="98" height="164" rx="8" fill="#FFFFFF" stroke="#234A73" stroke-width="2.4"/>
+<path d="M-12 -93 L12 -93" fill="none" stroke="#234A73" stroke-width="4"/>
+<path d="M-11 89 L11 89" fill="none" stroke="#234A73" stroke-width="4"/>
+<path d="M0 -37 C-42 -76 -57 -18 0 10 C57 -18 42 -76 0 -37 Z" fill="#8B0012" stroke="#8B0012" stroke-width="3"/>
+<path d="M-36 41 L-19 41 L-10 29 L0 53 L9 20 L19 41 H35" fill="none" stroke="#32699B" stroke-width="5"/>
+</g>
+<g transform="translate(60 -81) scale(0.79)">
+<path d="M-53 -48 H50 Q71 -48 71 -28 V14 Q71 35 50 35 H-13 L-38 57 L-35 35 H-53 Q-73 35 -73 14 V-28 Q-73 -48 -53 -48Z" fill="#FFFFFF" stroke="#234A73" stroke-width="7"/>
+<circle cx="-31" cy="-6" r="7.4" fill="#32699B" stroke="none" stroke-width="0"/>
+<circle cx="0" cy="-6" r="7.4" fill="#32699B" stroke="none" stroke-width="0"/>
+<circle cx="31" cy="-6" r="7.4" fill="#32699B" stroke="none" stroke-width="0"/>
+</g>
+</g>
+</g></g>
+<text x="527" y="457" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">临床随访</text></g>
+<g id="group-3">
+<rect x="639" y="263" width="6" height="25" rx="2" fill="#8B0012"/>
+<text x="659" y="285" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="26" font-weight="700" fill="#234A73" text-anchor="start">医学人工智能</text>
+<path d="M827 275 L1210 275" fill="none" stroke="#C7DCEA" stroke-width="2"/>
+<g id="icon-12" transform="translate(710.000 363.000) scale(0.2424933) translate(0.00000 0.00000)"><title>人工智能</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<circle cx="0" cy="0" r="208" fill="#EAF4FD" stroke="none" stroke-width="0"/>
+<rect x="-143" y="-117" width="286" height="234" rx="25" fill="#FFFFFF" stroke="#234A73" stroke-width="8"/>
+<rect x="-123" y="-97" width="246" height="193" rx="16" fill="#EAF4FD" stroke="#32699B" stroke-width="4.6"/>
+<path d="M-81 -135 L-81 -117" fill="none" stroke="#234A73" stroke-width="7.6"/>
+<path d="M-81 117 L-81 135" fill="none" stroke="#234A73" stroke-width="7.6"/>
+<path d="M-28 -135 L-28 -117" fill="none" stroke="#234A73" stroke-width="7.6"/>
+<path d="M-28 117 L-28 135" fill="none" stroke="#234A73" stroke-width="7.6"/>
+<path d="M28 -135 L28 -117" fill="none" stroke="#234A73" stroke-width="7.6"/>
+<path d="M28 117 L28 135" fill="none" stroke="#234A73" stroke-width="7.6"/>
+<path d="M81 -135 L81 -117" fill="none" stroke="#234A73" stroke-width="7.6"/>
+<path d="M81 117 L81 135" fill="none" stroke="#234A73" stroke-width="7.6"/>
+<path d="M-163 -63 L-143 -63" fill="none" stroke="#234A73" stroke-width="7.6"/>
+<path d="M143 -63 L163 -63" fill="none" stroke="#234A73" stroke-width="7.6"/>
+<path d="M-163 -18 L-143 -18" fill="none" stroke="#234A73" stroke-width="7.6"/>
+<path d="M143 -18 L163 -18" fill="none" stroke="#234A73" stroke-width="7.6"/>
+<path d="M-163 27 L-143 27" fill="none" stroke="#234A73" stroke-width="7.6"/>
+<path d="M143 27 L163 27" fill="none" stroke="#234A73" stroke-width="7.6"/>
+<path d="M-163 72 L-143 72" fill="none" stroke="#234A73" stroke-width="7.6"/>
+<path d="M143 72 L163 72" fill="none" stroke="#234A73" stroke-width="7.6"/>
+<g transform="translate(0 -7) scale(1.02)">
+<path d="M0 -55 Q-35 -79 -80 -65 V56 Q-35 41 0 64 Q35 41 80 56 V-65 Q35 -79 0 -55Z" fill="#FFFFFF" stroke="#234A73" stroke-width="5.8"/>
+<path d="M0 -55 L0 63" fill="none" stroke="#234A73" stroke-width="4.5"/>
+<path d="M-64 -42 Q-41 -51 -14 -38 M-64 -17 Q-41 -26 -14 -13 M-64 8 Q-41 -1 -14 12 M-64 33 Q-41 24 -14 37" fill="none" stroke="#32699B" stroke-width="3.7"/>
+<path d="M14 -38 Q41 -51 64 -42 M14 -13 Q41 -26 64 -17 M14 12 Q41 -1 64 8 M14 37 Q41 24 64 33" fill="none" stroke="#32699B" stroke-width="3.7"/>
+</g>
+<circle cx="-135" cy="-108" r="5.6" fill="#32699B" stroke="none" stroke-width="0"/>
+<circle cx="135" cy="-108" r="5.6" fill="#32699B" stroke="none" stroke-width="0"/>
+<circle cx="-135" cy="108" r="5.6" fill="#32699B" stroke="none" stroke-width="0"/>
+<circle cx="135" cy="108" r="5.6" fill="#32699B" stroke="none" stroke-width="0"/>
+</g>
+</g></g>
+<text x="710" y="457" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">人工智能</text>
+<g id="icon-13" transform="translate(853.000 363.000) scale(0.6786222) translate(-3.82550 -0.50050)"><title>时序模型</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<path d="M-59 -36 L-12 -55" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-59 -36 L-12 -16" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-59 -36 L-12 20" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-59 -36 L-12 56" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-59 1 L-12 -55" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-59 1 L-12 -16" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-59 1 L-12 20" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-59 1 L-12 56" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-59 38 L-12 -55" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-59 38 L-12 -16" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-59 38 L-12 20" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-59 38 L-12 56" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-12 -55 L35 -30" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-12 -55 L35 26" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-12 -16 L35 -30" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-12 -16 L35 26" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-12 20 L35 -30" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-12 20 L35 26" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-12 56 L35 -30" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<path d="M-12 56 L35 26" fill="none" stroke="#BAD1E7" stroke-width="3"/>
+<circle cx="-59" cy="-36" r="9.6" fill="#FFFFFF" stroke="#234A73" stroke-width="3.8"/>
+<circle cx="-59" cy="1" r="9.6" fill="#FFFFFF" stroke="#234A73" stroke-width="3.8"/>
+<circle cx="-59" cy="38" r="9.6" fill="#FFFFFF" stroke="#234A73" stroke-width="3.8"/>
+<circle cx="-12" cy="-55" r="9.6" fill="#B4D7F4" stroke="#234A73" stroke-width="3.8"/>
+<circle cx="-12" cy="-16" r="9.6" fill="#B4D7F4" stroke="#234A73" stroke-width="3.8"/>
+<circle cx="-12" cy="20" r="9.6" fill="#B4D7F4" stroke="#234A73" stroke-width="3.8"/>
+<circle cx="-12" cy="56" r="9.6" fill="#B4D7F4" stroke="#234A73" stroke-width="3.8"/>
+<circle cx="35" cy="-30" r="9.6" fill="#234A73" stroke="#234A73" stroke-width="3.8"/>
+<circle cx="35" cy="26" r="9.6" fill="#234A73" stroke="#234A73" stroke-width="3.8"/>
+<circle cx="47" cy="32" r="29" fill="#FFFFFF" stroke="#234A73" stroke-width="4.3"/>
+<path d="M47 15 V33 L58 41" fill="none" stroke="#32699B" stroke-width="4.9"/>
+</g>
+</g></g>
+<text x="853" y="457" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">时序模型</text>
+<g id="icon-14" transform="translate(996.000 363.000) scale(0.4896951) translate(0.00000 0.00000)"><title>循证知识</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<circle cx="0" cy="0" r="103" fill="#EAF4FD" stroke="none" stroke-width="0"/>
+<g transform="translate(-6 4) scale(0.96)">
+<path d="M0 -55 Q-35 -79 -80 -65 V56 Q-35 41 0 64 Q35 41 80 56 V-65 Q35 -79 0 -55Z" fill="#FFFFFF" stroke="#234A73" stroke-width="5.8"/>
+<path d="M0 -55 L0 63" fill="none" stroke="#234A73" stroke-width="4.5"/>
+<path d="M-64 -42 Q-41 -51 -14 -38 M-64 -17 Q-41 -26 -14 -13 M-64 8 Q-41 -1 -14 12 M-64 33 Q-41 24 -14 37" fill="none" stroke="#32699B" stroke-width="3.7"/>
+<path d="M14 -38 Q41 -51 64 -42 M14 -13 Q41 -26 64 -17 M14 12 Q41 -1 64 8 M14 37 Q41 24 64 33" fill="none" stroke="#32699B" stroke-width="3.7"/>
+<circle cx="66" cy="46" r="33" fill="#FFFFFF" stroke="#234A73" stroke-width="5.6"/>
+<path d="M48 45 L62 58 L84 33" fill="none" stroke="#8B0012" stroke-width="6.2"/>
+</g>
+</g>
+</g></g>
+<text x="996" y="457" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">循证知识</text>
+<g id="icon-15" transform="translate(1139.000 363.000) scale(0.4238538) translate(0.00000 0.00000)"><title>数据保护</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<circle cx="0" cy="0" r="119" fill="#EAF4FD" stroke="none" stroke-width="0"/>
+<g transform="translate(-18 -2) scale(1)">
+<path d="M-67 35 V72 C-67 102 67 102 67 72 V35 Z" fill="#FFFFFF" stroke="#234A73" stroke-width="5.4"/>
+<path d="M-67 35 C-67 63 67 63 67 35" fill="none" stroke="#234A73" stroke-width="4.6"/>
+<circle cx="-46" cy="66" r="4.8" fill="#32699B" stroke="none" stroke-width="0"/>
+<circle cx="-30" cy="69" r="4.8" fill="#32699B" stroke="none" stroke-width="0"/>
+<path d="M-67 -10 V27 C-67 57 67 57 67 27 V-10 Z" fill="#EAF4FD" stroke="#234A73" stroke-width="5.4"/>
+<path d="M-67 -10 C-67 18 67 18 67 -10" fill="none" stroke="#234A73" stroke-width="4.6"/>
+<circle cx="-46" cy="21" r="4.8" fill="#32699B" stroke="none" stroke-width="0"/>
+<circle cx="-30" cy="24" r="4.8" fill="#32699B" stroke="none" stroke-width="0"/>
+<path d="M-67 -55 V-18 C-67 12 67 12 67 -18 V-55 Z" fill="#FFFFFF" stroke="#234A73" stroke-width="5.4"/>
+<path d="M-67 -55 C-67 -27 67 -27 67 -55" fill="none" stroke="#234A73" stroke-width="4.6"/>
+<circle cx="-46" cy="-24" r="4.8" fill="#32699B" stroke="none" stroke-width="0"/>
+<circle cx="-30" cy="-21" r="4.8" fill="#32699B" stroke="none" stroke-width="0"/>
+<ellipse cx="0" cy="-55" rx="67" ry="22" fill="#B4D7F4" stroke="#234A73" stroke-width="5.4"/>
+</g>
+<g transform="translate(51 45) scale(1)">
+<path d="M-25 -14 V-29 A25 25 0 0 1 25 -29 V-13" fill="none" stroke="#234A73" stroke-width="7"/>
+<rect x="-36" y="-17" width="72" height="59" rx="10" fill="#FFFFFF" stroke="#234A73" stroke-width="5.5"/>
+<circle cx="0" cy="6" r="7" fill="#32699B" stroke="none" stroke-width="0"/>
+<path d="M0 9 L0 23" fill="none" stroke="#32699B" stroke-width="7"/>
+</g>
+</g>
+</g></g>
+<text x="1139" y="457" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">数据保护</text></g>
+<g id="group-4">
+<rect x="27" y="500" width="6" height="25" rx="2" fill="#8B0012"/>
+<text x="47" y="522" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="26" font-weight="700" fill="#234A73" text-anchor="start">临床研究</text>
+<path d="M163 512 L598 512" fill="none" stroke="#C7DCEA" stroke-width="2"/>
+<g id="icon-16" transform="translate(98.000 600.000) scale(0.2316843) translate(-8.82850 -1.65350)"><title>多中心验证</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<path d="M-121 -60 V-137 Q-121 -152 -106 -152 H-57 M-121 60 V137 Q-121 152 -106 152 H-57" fill="none" stroke="#32699B" stroke-width="6"/>
+<path d="M-121 -60 L-121 60" fill="none" stroke="#32699B" stroke-width="6"/>
+<path d="M-121 0 L-57 0" fill="none" stroke="#32699B" stroke-width="6"/>
+<circle cx="-121" cy="0" r="8" fill="#234A73" stroke="none" stroke-width="0"/>
+<circle cx="-57" cy="-152" r="5" fill="#234A73" stroke="none" stroke-width="0"/>
+<g transform="translate(52 -152) scale(1.05)">
+<g transform="translate(0 0) scale(1)">
+<rect x="-65" y="-17" width="130" height="70" rx="5" fill="#EAF4FD" stroke="#234A73" stroke-width="6"/>
+<rect x="-32" y="-58" width="64" height="111" rx="5" fill="#FFFFFF" stroke="#234A73" stroke-width="6"/>
+<path d="M-13 -32 L13 -32" stroke="#8B0012" stroke-width="8.84" fill="none"/>
+<path d="M0 -45 L0 -19" stroke="#8B0012" stroke-width="8.84" fill="none"/>
+<path d="M-53 0 L-45 0" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M-53 19 L-45 19" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M-53 38 L-45 38" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M45 0 L53 0" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M45 19 L53 19" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M45 38 L53 38" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<rect x="-17" y="-7" width="8" height="8" rx="1" fill="#32699B" stroke="none" stroke-width="0"/>
+<rect x="-17" y="9" width="8" height="8" rx="1" fill="#32699B" stroke="none" stroke-width="0"/>
+<rect x="9" y="-7" width="8" height="8" rx="1" fill="#32699B" stroke="none" stroke-width="0"/>
+<rect x="9" y="9" width="8" height="8" rx="1" fill="#32699B" stroke="none" stroke-width="0"/>
+<rect x="-12" y="29" width="24" height="24" rx="2" fill="#B4D7F4" stroke="#234A73" stroke-width="4"/>
+<path d="M-72 54 L72 54" stroke="#234A73" stroke-width="6" fill="none"/>
+</g>
+<circle cx="65" cy="39" r="23" fill="#FFFFFF" stroke="#234A73" stroke-width="4.3"/>
+<path d="M53 39 L62 48 L78 29" fill="none" stroke="#32699B" stroke-width="5.5"/>
+</g>
+<circle cx="-57" cy="0" r="5" fill="#234A73" stroke="none" stroke-width="0"/>
+<g transform="translate(52 0) scale(1.05)">
+<g transform="translate(0 0) scale(1)">
+<rect x="-65" y="-17" width="130" height="70" rx="5" fill="#EAF4FD" stroke="#234A73" stroke-width="6"/>
+<rect x="-32" y="-58" width="64" height="111" rx="5" fill="#FFFFFF" stroke="#234A73" stroke-width="6"/>
+<path d="M-13 -32 L13 -32" stroke="#8B0012" stroke-width="8.84" fill="none"/>
+<path d="M0 -45 L0 -19" stroke="#8B0012" stroke-width="8.84" fill="none"/>
+<path d="M-53 0 L-45 0" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M-53 19 L-45 19" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M-53 38 L-45 38" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M45 0 L53 0" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M45 19 L53 19" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M45 38 L53 38" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<rect x="-17" y="-7" width="8" height="8" rx="1" fill="#32699B" stroke="none" stroke-width="0"/>
+<rect x="-17" y="9" width="8" height="8" rx="1" fill="#32699B" stroke="none" stroke-width="0"/>
+<rect x="9" y="-7" width="8" height="8" rx="1" fill="#32699B" stroke="none" stroke-width="0"/>
+<rect x="9" y="9" width="8" height="8" rx="1" fill="#32699B" stroke="none" stroke-width="0"/>
+<rect x="-12" y="29" width="24" height="24" rx="2" fill="#B4D7F4" stroke="#234A73" stroke-width="4"/>
+<path d="M-72 54 L72 54" stroke="#234A73" stroke-width="6" fill="none"/>
+</g>
+<circle cx="65" cy="39" r="23" fill="#FFFFFF" stroke="#234A73" stroke-width="4.3"/>
+<path d="M53 39 L62 48 L78 29" fill="none" stroke="#32699B" stroke-width="5.5"/>
+</g>
+<circle cx="-57" cy="152" r="5" fill="#234A73" stroke="none" stroke-width="0"/>
+<g transform="translate(52 152) scale(1.05)">
+<g transform="translate(0 0) scale(1)">
+<rect x="-65" y="-17" width="130" height="70" rx="5" fill="#EAF4FD" stroke="#234A73" stroke-width="6"/>
+<rect x="-32" y="-58" width="64" height="111" rx="5" fill="#FFFFFF" stroke="#234A73" stroke-width="6"/>
+<path d="M-13 -32 L13 -32" stroke="#8B0012" stroke-width="8.84" fill="none"/>
+<path d="M0 -45 L0 -19" stroke="#8B0012" stroke-width="8.84" fill="none"/>
+<path d="M-53 0 L-45 0" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M-53 19 L-45 19" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M-53 38 L-45 38" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M45 0 L53 0" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M45 19 L53 19" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<path d="M45 38 L53 38" stroke="#32699B" stroke-width="5.5" fill="none"/>
+<rect x="-17" y="-7" width="8" height="8" rx="1" fill="#32699B" stroke="none" stroke-width="0"/>
+<rect x="-17" y="9" width="8" height="8" rx="1" fill="#32699B" stroke="none" stroke-width="0"/>
+<rect x="9" y="-7" width="8" height="8" rx="1" fill="#32699B" stroke="none" stroke-width="0"/>
+<rect x="9" y="9" width="8" height="8" rx="1" fill="#32699B" stroke="none" stroke-width="0"/>
+<rect x="-12" y="29" width="24" height="24" rx="2" fill="#B4D7F4" stroke="#234A73" stroke-width="4"/>
+<path d="M-72 54 L72 54" stroke="#234A73" stroke-width="6" fill="none"/>
+</g>
+<circle cx="65" cy="39" r="23" fill="#FFFFFF" stroke="#234A73" stroke-width="4.3"/>
+<path d="M53 39 L62 48 L78 29" fill="none" stroke="#32699B" stroke-width="5.5"/>
+</g>
+</g>
+</g></g>
+<text x="98" y="694" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">多中心验证</text>
+<g id="icon-17" transform="translate(241.000 600.000) scale(0.6651700) translate(-10.92550 2.79950)"><title>研究评价</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<rect x="-55" y="-60" width="94" height="122" rx="9" fill="#FFFFFF" stroke="#234A73" stroke-width="5.3"/>
+<rect x="-28" y="-68" width="44" height="19" rx="5" fill="#B4D7F4" stroke="#234A73" stroke-width="4.5"/>
+<path d="M-37 -24 H17" fill="none" stroke="#32699B" stroke-width="5"/>
+<rect x="-37" y="19" width="11" height="20" rx="1.5" fill="#B4D7F4" stroke="none" stroke-width="0"/>
+<rect x="-19" y="4" width="11" height="35" rx="1.5" fill="#32699B" stroke="none" stroke-width="0"/>
+<rect x="-1" y="-7" width="11" height="46" rx="1.5" fill="#234A73" stroke="none" stroke-width="0"/>
+<path d="M-39 40 L18 40" fill="none" stroke="#234A73" stroke-width="3"/>
+<circle cx="33" cy="11" r="32" fill="#FFFFFF" stroke="#234A73" stroke-width="5"/>
+<path d="M12 21 L28 4 L39 13 L54 -3" fill="none" stroke="#8B0012" stroke-width="4.6"/>
+<path d="M55 34 L74 57" fill="none" stroke="#234A73" stroke-width="11"/>
+<path d="M56 35 L73 55" fill="none" stroke="#B4D7F4" stroke-width="3.5"/>
+</g>
+</g></g>
+<text x="241" y="694" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">研究评价</text>
+<g id="icon-18" transform="translate(384.000 600.000) scale(0.4238538) translate(0.00000 0.00000)"><title>知情同意</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<circle cx="0" cy="0" r="119" fill="#EAF4FD" stroke="none" stroke-width="0"/>
+<g transform="translate(-97 -85) scale(0.112)">
+<g stroke="#234A73" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#243B5A" d="M307 65 C330 -11 454 3 460 88 Q477 93 475 118 L329 225 L308 211 C233 201 236 98 307 65Z"/>
+<path fill="#182F4D" stroke="none" d="M305 62 Q311 119 341 137 Q297 123 298 72Z"/>
+<path fill="#BAD1E7" d="M328 223 C273 179 460 33 473 115 L475 134Z"/>
+<path fill="#243B5A" d="M328 224 C395 84 601 85 681 223 C754 281 735 374 654 420 L522 476 Q282 491 283 328 C283 294 300 257 328 224Z"/>
+<path fill="#FFCBAA" d="M391 406 Q376 479 337 565 L511 688 L550 623 Q495 589 470 577 Q470 561 479 532 C538 576 571 557 621 502 Q639 483 647 456 Q650 441 669 407 Q711 341 665 251 Q628 330 487 365 L451 374 C452 319 400 306 377 340 Q351 376 391 406Z"/>
+<path d="M398 348 Q426 344 426 380 M415 377 Q397 385 406 401" fill="none" stroke="#A36F54" stroke-width="8"/>
+<path fill="#243B5A" stroke="none" d="M482 358 Q399 452 435 561 Q414 494 509 360Z"/>
+<path d="M373 395 Q387 434 417 430" fill="none" stroke-width="8"/>
+<path d="M447 499 Q459 523 480 538 L486 528Z M468 553 Q458 580 470 602 L480 555Z" fill="#234A73" stroke="none"/>
+<path d="M445 315 C500 306 563 272 601 239 C581 284 509 315 445 315Z" stroke="none" fill="#182F4D"/>
+<path d="M555 357 Q588 349 613 369 M657 385 Q671 382 678 390" stroke-width="9" fill="none"/>
+<path d="M541 397 Q559 423 586 421 M630 433 Q645 446 657 443" stroke-width="12" fill="none"/>
+<path d="M614 451 Q612 461 618 471 Q621 485 600 486" fill="none" stroke="#935D44" stroke-width="7"/>
+<path d="M546 488 Q562 514 585 506" fill="none" stroke="#C24D44" stroke-width="9"/>
+<path d="M499 439 l18 -15 M513 448 l18 -15 M527 452 l14 -12" fill="none" stroke-width="9" stroke="#F7A08B"/>
+<path d="M291 596 Q316 563 339 556 C404 567 423 610 497 602 Q581 623 610 700 Q689 760 649 838 L715 943 C819 1039 823 1192 734 1287 L783 1454 Q772 1476 718 1487 Q717 1504 669 1510 Q512 1543 346 1517 Q329 1515 327 1504 Q176 1492 172 1450 Q199 1273 279 1123 L333 915 L291 596Z" fill="#EAF4FD"/>
+<path d="M329 1503 Q331 1397 370 1265 Q340 1410 345 1517 Q329 1515 329 1503Z M693 1331 Q718 1433 719 1489 L707 1494Z M263 1396 Q276 1260 333 1164 Q285 1297 263 1396Z" fill="#32699B" stroke="none"/>
+<path d="M315 1501 Q227 1493 178 1456 Q203 1291 277 1133 L363 1215 Q314 1397 315 1501Z" fill="#B4D7F4" stroke="none"/>
+<path d="M296 592 C345 539 329 540 387 578 Q475 644 499 648 C529 644 498 595 471 578 C524 602 588 636 568 678 Q545 700 499 657 C488 711 444 715 384 660Z" fill="#BAD1E7"/>
+<path d="M326 972 Q469 881 615 882" fill="none" stroke-width="11"/>
+<path d="M391 936 Q402 903 398 852 Q408 910 399 932Z M439 914 Q457 879 457 849 Q466 885 451 910Z M509 869 Q562 835 577 810 Q560 851 509 869Z M375 1047 Q377 984 417 940 Q390 998 375 1047Z M433 1095 Q419 997 467 918 Q443 993 433 1095Z M702 1275 Q744 1208 755 1157 Q748 1231 711 1277Z" stroke="none" fill="#234A73"/>
+<path fill="#FFCBAA" d="M521 892 C547 859 603 812 646 835 L697 859 Q742 887 727 950 Q708 930 690 922 C654 918 626 925 595 934 Q579 939 574 928 Q550 937 544 924 Q520 925 531 904 Q516 903 521 892Z"/>
+<path d="M530 905 Q576 865 610 856 M542 925 Q575 894 626 876 M572 928 Q609 908 644 898 M676 923 Q697 924 702 913" stroke-width="7" fill="none"/>
+<path d="M216 835 L215 1019 C214 1114 461 1316 562 1345 C594 1356 650 1347 672 1325 Q714 1317 713 1291 Q730 1272 707 1264 Q652 1278 619 1269 C665 1271 681 1248 647 1240 Q557 1213 510 1236 C491 1247 392 1087 324 1007 L343 839Z" fill="#FFCBAA"/>
+<path d="M584 1262 Q643 1281 705 1265 M617 1306 Q686 1306 713 1288 M596 1328 Q643 1331 675 1322" fill="none" stroke-width="7.5"/>
+<path d="M385 658 C329 593 293 573 242 628 C205 676 181 791 188 832 L192 868 L211 871 Q276 833 346 872 L366 860 Q380 797 368 713" fill="#EAF4FD"/>
+<path d="M187 828 Q265 775 366 831 Q364 864 355 879 Q272 822 193 875Z" fill="#BAD1E7"/>
+<path d="M680 1047 C645 1006 612 1071 685 1099 C757 1036 691 1005 680 1047Z" fill="#B63731" stroke="none"/>
+</g>
+</g>
+<g transform="translate(37 19) scale(1)">
+<rect x="-45" y="-67" width="92" height="122" rx="8" fill="#FFFFFF" stroke="#234A73" stroke-width="5"/>
+<rect x="-22" y="-76" width="45" height="20" rx="6" fill="#B4D7F4" stroke="#234A73" stroke-width="4.6"/>
+<path d="M-29 -35 L26 -35" fill="none" stroke="#32699B" stroke-width="4.2"/>
+<path d="M-29 -20 L26 -20" fill="none" stroke="#32699B" stroke-width="4.2"/>
+<path d="M-29 -5 L5 -5" fill="none" stroke="#32699B" stroke-width="4.2"/>
+<path d="M-29 32 Q-12 0 -14 27 Q-13 40 -2 30 L5 24 Q9 29 15 28" fill="none" stroke="#32699B" stroke-width="4.4"/>
+<path d="M13 44 L17 23 L57 -17 Q61 -21 65 -17 L73 -10 Q78 -6 73 -2 L33 38Z" fill="#B4D7F4" stroke="#234A73" stroke-width="4.5"/>
+<path d="M13 44 L17 23 L33 38 Z" fill="#FFFFFF" stroke="#234A73" stroke-width="3.5"/>
+<path d="M51 -9 L65 5" fill="none" stroke="#234A73" stroke-width="4"/>
+</g>
+</g>
+</g></g>
+<text x="384" y="694" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">知情同意</text>
+<g id="icon-19" transform="translate(527.000 600.000) scale(0.4238538) translate(0.00000 0.00000)"><title>医生审核</title><g stroke-linejoin="round" stroke-linecap="round"><g>
+<circle cx="0" cy="0" r="119" fill="#EAF4FD" stroke="none" stroke-width="0"/>
+<g transform="translate(-8 -3) scale(0.73)">
+<path d="M-68 -28 Q-80 -113 -26 -119 Q53 -147 69 -65 L76 -7 Q82 25 46 35 H-49 Q-79 21 -68 -28Z" fill="#234A73" stroke="#234A73" stroke-width="6"/>
+<path d="M-53 -54 Q1 -52 18 -94 Q28 -62 54 -50 V-18 C52 28 27 45 0 45 C-27 45 -53 22 -53 -17Z" fill="#FFCFB4" stroke="#234A73" stroke-width="6"/>
+<path d="M-30 -26 Q-21 -34 -14 -26 M13 -26 Q22 -34 30 -26" fill="none" stroke="#234A73" stroke-width="5.1"/>
+<path d="M-11 9 Q0 21 11 9" fill="none" stroke="#8B0012" stroke-width="4.7"/>
+<path d="M-27 35 V53 L-56 66 V107 H55 V66 L27 53 V35 Q0 53 -27 35Z" fill="#FFCFB4" stroke="#234A73" stroke-width="5"/>
+<path d="M-29 52 L0 72 L29 52 L54 73 V125 H-56 V73Z" fill="#B4D7F4" stroke="#234A73" stroke-width="5"/>
+<path d="M-31 50 L-83 73 Q-110 86 -110 129 H110 Q110 86 83 73 L31 50 L0 122Z" fill="#FFFFFF" stroke="#234A73" stroke-width="6"/>
+<path d="M-34 54 L-51 76 L-33 87 L-44 96 L-15 121 M34 54 L51 76 L33 87 L44 96 L15 121" fill="none" stroke="#32699B" stroke-width="4.8"/>
+<path d="M-53 63 Q-74 66 -74 87 M-86 109 Q-93 87 -74 87 Q-55 87 -62 109" fill="none" stroke="#234A73" stroke-width="4.8"/>
+</g>
+<g transform="translate(52 47) scale(1)">
+<path d="M0 -45 Q23 -30 43 -30 V-7 Q43 31 0 51 Q-43 31 -43 -7 V-30 Q-22 -30 0 -45Z" fill="#FFFFFF" stroke="#234A73" stroke-width="5.4"/>
+<path d="M-20 1 l13 13 25 -28" fill="none" stroke="#32699B" stroke-width="7.7"/>
+</g>
+</g>
+</g></g>
+<text x="527" y="694" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">医生审核</text></g>
+<g id="group-5">
+<rect x="639" y="500" width="6" height="25" rx="2" fill="#8B0012"/>
+<text x="659" y="522" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="26" font-weight="700" fill="#234A73" text-anchor="start">科研分析</text>
+<path d="M775 512 L1210 512" fill="none" stroke="#C7DCEA" stroke-width="2"/>
+<g id="icon-20" transform="translate(710.000 600.000) scale(1.0600000) translate(-50.00000 -50.00000)"><title>目标</title><g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<circle cx="44" cy="56" r="34" fill="#EAF4FD"/>
+<circle cx="44" cy="56" r="23" fill="#FFFFFF" stroke="#32699B"/>
+<circle cx="44" cy="56" r="12" fill="#BAD1E7"/>
+<circle cx="44" cy="56" r="3" stroke="#8B0012" fill="#8B0012"/>
+<path d="M44 56L81 19" stroke="#8B0012"/>
+<path d="M66 34V22l13-13v12h12L78 34Z" fill="#8B0012" stroke="#8B0012"/>
+</g></g>
+<text x="710" y="694" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">目标</text>
+<g id="icon-21" transform="translate(853.000 600.000) scale(1.0600000) translate(-50.00000 -50.00000)"><title>证据</title><g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M24 18h-8a4 4 0 0 0-4 4v61a4 4 0 0 0 4 4h44a4 4 0 0 0 4-4v-5" fill="#BAD1E7"/>
+<path d="M26 10h34l15 15v49q0 4-4 4H26q-4 0-4-4V14q0-4 4-4Z" fill="#FFFFFF"/>
+<path d="M60 10v15h15" fill="#BAD1E7"/>
+<path d="M32 25h15M32 36h32M32 47h13M32 58h7" stroke="#32699B"/>
+<path d="M75 75 89 89" stroke-width="3.4"/>
+<circle cx="64" cy="64" r="18" fill="#EAF4FD"/>
+<path d="m56 64 6 6 11-13" stroke="#8B0012" stroke-width="3.4"/>
+</g></g>
+<text x="853" y="694" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">证据</text>
+<g id="icon-22" transform="translate(996.000 600.000) scale(1.0600000) translate(-50.00000 -50.00000)"><title>趋势</title><g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M21 70 40 49 57 56 82 24v52H21Z" fill="#EAF4FD" stroke="none"/>
+<path d="M12 13v73h76"/>
+<path d="M12 29h5m-5 19h5m-5 19h5m15 19v-5m18 5v-5m18 5v-5" stroke="#32699B"/>
+<path d="M21 70 40 49 57 56" stroke="#32699B"/>
+<path d="M57 56 85 20m-14 2 14-2 1 14" stroke="#8B0012" stroke-width="3.4"/>
+<g fill="#FFFFFF">
+<circle cx="21" cy="70" r="4"/>
+<circle cx="40" cy="49" r="4"/>
+<circle cx="57" cy="56" r="4"/>
+</g>
+</g></g>
+<text x="996" y="694" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">趋势</text>
+<g id="icon-23" transform="translate(1139.000 600.000) scale(1.0600000) translate(-50.00000 -50.00000)"><title>对照</title><g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M12 12v76h76"/>
+<path d="M20 16h64v10H20z" fill="#8B0012" stroke="#8B0012"/>
+<path d="M20 31h40v10H20z" fill="#BAD1E7"/>
+<path d="M20 49h53v10H20z" fill="#32699B" stroke="#32699B"/>
+<path d="M20 64h30v10H20z" fill="#BAD1E7"/>
+</g></g>
+<text x="1139" y="694" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">对照</text></g>
+<g id="group-6">
+<rect x="27" y="737" width="6" height="25" rx="2" fill="#8B0012"/>
+<text x="47" y="759" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="26" font-weight="700" fill="#234A73" text-anchor="start">项目管理</text>
+<path d="M163 749 L598 749" fill="none" stroke="#C7DCEA" stroke-width="2"/>
+<g id="icon-24" transform="translate(98.000 837.000) scale(1.0600000) translate(-50.00000 -50.00000)"><title>团队</title><g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g fill="#EAF4FD">
+<circle cx="23" cy="42" r="9"/>
+<circle cx="77" cy="42" r="9"/>
+<path d="M9 74v-4a14 14 0 0 1 28-1v5ZM63 74v-5a14 14 0 0 1 28 1v4Z"/>
+</g>
+<path d="M31 29Q50 11 69 29" stroke="#32699B"/>
+<circle cx="50" cy="20" r="6" fill="#FFFFFF" stroke="#8B0012"/>
+<circle cx="50" cy="43" r="12" fill="#BAD1E7"/>
+<path d="M28 83v-5a22 18 0 0 1 44 0v5Z" fill="#BAD1E7"/>
+<path d="m43 61 7 10 7-10" fill="#FFFFFF"/>
+<path d="M38 83v-7m24 7v-7"/>
+</g></g>
+<text x="98" y="931" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">团队</text>
+<g id="icon-25" transform="translate(241.000 837.000) scale(1.0600000) translate(-50.00000 -50.00000)"><title>计划</title><g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<rect x="12" y="19" width="73" height="64" rx="6" fill="#FFFFFF"/>
+<path d="M12 38V25q0-6 6-6h61q6 0 6 6v13Z" fill="#BAD1E7"/>
+<path d="M28 11v16m40-16v16" stroke-width="3.4"/>
+<g stroke="#32699B">
+<path d="M24 49h5m8 0h5m8 0h5m8 0h5M24 60h5m8 0h5M24 71h5m8 0h5"/>
+</g>
+<circle cx="71" cy="71" r="18" fill="#EAF4FD"/>
+<path d="M71 60v11l8 5" stroke="#8B0012" stroke-width="3.4"/>
+</g></g>
+<text x="241" y="931" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">计划</text>
+<g id="icon-26" transform="translate(384.000 837.000) scale(1.0600000) translate(-50.00000 -50.00000)"><title>流程</title><g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<rect x="11" y="14" width="32" height="22" rx="4" fill="#EAF4FD"/>
+<rect x="57" y="39" width="32" height="22" rx="4" fill="#BAD1E7"/>
+<rect x="11" y="64" width="32" height="22" rx="4" fill="#EAF4FD"/>
+<path d="M43 25h25q5 0 5 5v9m-6-6 6 6 6-6M73 61v9q0 5-5 5H43m6-6-6 6 6 6" stroke="#32699B"/>
+<path d="M20 25h14M66 50h14"/>
+<path d="M20 75l5 5 9-10" stroke="#8B0012"/>
+</g></g>
+<text x="384" y="931" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">流程</text>
+<g id="icon-27" transform="translate(527.000 837.000) scale(1.0600000) translate(-50.00000 -50.00000)"><title>核查</title><g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<rect x="18" y="15" width="64" height="74" rx="6" fill="#EAF4FD"/>
+<rect x="35" y="10" width="30" height="13" rx="4" fill="#BAD1E7"/>
+<path d="m29 37 5 5 9-10m-14 22 5 5 9-10m-14 22 5 5 9-10" stroke="#8B0012" stroke-width="3.4"/>
+<path d="M51 37h19M51 54h19M51 71h15" stroke="#32699B"/>
+</g></g>
+<text x="527" y="931" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">核查</text></g>
+<g id="group-7">
+<rect x="639" y="737" width="6" height="25" rx="2" fill="#8B0012"/>
+<text x="659" y="759" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="26" font-weight="700" fill="#234A73" text-anchor="start">学术交流</text>
+<path d="M775 749 L1210 749" fill="none" stroke="#C7DCEA" stroke-width="2"/>
+<g id="icon-28" transform="translate(710.000 837.000) scale(1.0600000) translate(-50.00000 -50.00000)"><title>创新</title><g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M39 71c0-10-13-14-13-30a24 24 0 1 1 48 0c0 16-13 20-13 30Z" fill="#EAF4FD"/>
+<path d="M39 71h22v6q0 6-6 6H45q-6 0-6-6Z" fill="#BAD1E7"/>
+<path d="M46 89h8M39 77h22"/>
+<path d="M50 70V50m-10-9 10 9 10-9" stroke="#8B0012"/>
+<path d="M35 38q2-9 10-12" stroke="#32699B"/>
+<path d="M16 42H9m82 0h-7M20 25l-6-4m66 4 6-4M32 14l-4-5m40 5 4-5" stroke="#32699B"/>
+</g></g>
+<text x="710" y="931" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">创新</text>
+<g id="icon-29" transform="translate(853.000 837.000) scale(1.0600000) translate(-50.00000 -50.00000)"><title>成果</title><g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M25 23H10q1 27 25 29M75 23h15Q89 50 65 52" fill="#EAF4FD"/>
+<path d="M45 57v8q0 7-8 10h26q-8-3-8-10v-8Z" fill="#BAD1E7"/>
+<path d="M25 14h50c-1 29-9 45-25 45S26 43 25 14Z" fill="#EAF4FD"/>
+<path d="M21 14h58" stroke-width="3.4"/>
+<rect x="29" y="75" width="42" height="12" rx="3" fill="#BAD1E7"/>
+<path d="m50 25 3.3 6.8 7.7 1.1-5.5 5.4 1.3 7.5-6.8-3.6-6.8 3.6 1.3-7.5-5.5-5.4 7.7-1.1Z" stroke="#8B0012" fill="#8B0012" stroke-width="2.8"/>
+</g></g>
+<text x="853" y="931" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">成果</text>
+<g id="icon-30" transform="translate(996.000 837.000) scale(1.0600000) translate(-50.00000 -50.00000)"><title>教学</title><g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<rect x="28" y="12" width="60" height="45" rx="3" fill="#EAF4FD"/>
+<path d="M24 12h67M52 46l11-10 8 3 9-11m-9 0h9v9" stroke="#32699B"/>
+<circle cx="28" cy="37" r="10" fill="#FFFFFF"/>
+<path d="M12 72v-6q0-13 16-13 8 0 13 6l11-8q4-3 7 1 2 3-1 6L43 72Z" fill="#BAD1E7"/>
+<path d="m21 54 7 9 6-9" fill="#FFFFFF"/>
+<path d="M56 53 69 39" stroke="#8B0012"/>
+<path d="M15 73h45l-3 15H18Z" fill="#EAF4FD"/>
+<rect x="10" y="68" width="55" height="7" rx="2" fill="#BAD1E7"/>
+</g></g>
+<text x="996" y="931" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">教学</text>
+<g id="icon-31" transform="translate(1139.000 837.000) scale(1.0600000) translate(-50.00000 -50.00000)"><title>决策</title><g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="m50 10 21 16-21 16-21-16Z" fill="#EAF4FD"/>
+<path d="M29 26H19q-2 0-2 3v31m-6-7 6 7 6-7M71 26h10q2 0 2 3v31m-6-7 6 7 6-7" stroke="#32699B"/>
+<rect x="8" y="66" width="32" height="22" rx="5" fill="#EAF4FD"/>
+<rect x="60" y="66" width="32" height="22" rx="5" fill="#BAD1E7"/>
+<path d="m17 77 5 5 9-10" stroke="#32699B"/>
+<path d="m71 72 10 10m0-10L71 82" stroke="#8B0012"/>
+<circle cx="50" cy="26" r="4" fill="#234A73"/>
+</g></g>
+<text x="1139" y="931" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" font-size="22" font-weight="500" fill="#000000" text-anchor="middle">决策</text></g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="510" viewBox="-55 -40 3190 1479" stroke-linejoin="round" stroke-linecap="round"><title>成果总结 · 科研项目成果分类示例（示意）</title><rect x="-55" y="-40" width="3190" height="1479" fill="#FFFFFF"/><g id="highlight"><text x="567.5" y="109" text-anchor="middle" fill="#8B0012" font-size="104" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">科研成果</text><path d="M15 152L1120 152" fill="none" stroke="#E5B4BB" stroke-width="5"/><circle cx="570" cy="563" r="307" fill="#EAF4FD" stroke="none" stroke-width="4"/><g transform="translate(345 338) scale(4.5)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M25 23H10q1 27 25 29M75 23h15Q89 50 65 52" fill="#EAF4FD"/>
+<path d="M45 57v8q0 7-8 10h26q-8-3-8-10v-8Z" fill="#BAD1E7"/>
+<path d="M25 14h50c-1 29-9 45-25 45S26 43 25 14Z" fill="#EAF4FD"/>
+<path d="M21 14h58" stroke-width="3.4"/>
+<rect x="29" y="75" width="42" height="12" rx="3" fill="#BAD1E7"/>
+<path d="m50 25 3.3 6.8 7.7 1.1-5.5 5.4 1.3 7.5-6.8-3.6-6.8 3.6 1.3-7.5-5.5-5.4 7.7-1.1Z" stroke="#8B0012" fill="#8B0012" stroke-width="2.8"/>
+</g>
+</g><text x="570" y="1055" text-anchor="middle" fill="#8B0012" font-size="104" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">项目成果清单</text><text x="570" y="1202" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">按用途分类归档</text><path d="M1160 205L1160 1332" fill="none" stroke="#BAD1E7" stroke-width="4"/></g><g id="details"><text x="2136" y="109" text-anchor="middle" fill="#234A73" font-size="104" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">成果类型与内容</text><path d="M1212 152L3060 152" fill="none" stroke="#BAD1E7" stroke-width="5"/></g><g id="item0"><circle cx="1375" cy="375" r="134" fill="#EAF4FD" stroke="none" stroke-width="4"/><g transform="translate(1276 276) scale(1.98)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M24 18h-8a4 4 0 0 0-4 4v61a4 4 0 0 0 4 4h44a4 4 0 0 0 4-4v-5" fill="#BAD1E7"/>
+<path d="M26 10h34l15 15v49q0 4-4 4H26q-4 0-4-4V14q0-4 4-4Z" fill="#FFFFFF"/>
+<path d="M60 10v15h15" fill="#BAD1E7"/>
+<path d="M32 25h15M32 36h32M32 47h13M32 58h7" stroke="#32699B"/>
+<path d="M75 75 89 89" stroke-width="3.4"/>
+<circle cx="64" cy="64" r="18" fill="#EAF4FD"/>
+<path d="m56 64 6 6 11-13" stroke="#8B0012" stroke-width="3.4"/>
+</g>
+</g><text x="1570" y="350" text-anchor="start" fill="#234A73" font-size="98" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">研究资料</text><text x="1570" y="489" text-anchor="start" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">数据字典、调查表与填写说明</text><path d="M1210 572.5L3059 572.5" fill="none" stroke="#BAD1E7" stroke-width="4"/></g><g id="item1"><circle cx="1375" cy="770" r="134" fill="#EAF4FD" stroke="none" stroke-width="4"/><g transform="translate(1276 671) scale(1.98)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g fill="#EAF4FD">
+<circle cx="23" cy="42" r="9"/>
+<circle cx="77" cy="42" r="9"/>
+<path d="M9 74v-4a14 14 0 0 1 28-1v5ZM63 74v-5a14 14 0 0 1 28 1v4Z"/>
+</g>
+<path d="M31 29Q50 11 69 29" stroke="#32699B"/>
+<circle cx="50" cy="20" r="6" fill="#FFFFFF" stroke="#8B0012"/>
+<circle cx="50" cy="43" r="12" fill="#BAD1E7"/>
+<path d="M28 83v-5a22 18 0 0 1 44 0v5Z" fill="#BAD1E7"/>
+<path d="m43 61 7 10 7-10" fill="#FFFFFF"/>
+<path d="M38 83v-7m24 7v-7"/>
+</g>
+</g><text x="1570" y="745" text-anchor="start" fill="#234A73" font-size="98" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">教学资源</text><text x="1570" y="884" text-anchor="start" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">培训讲义、操作手册与练习题</text><path d="M1210 967.5L3059 967.5" fill="none" stroke="#BAD1E7" stroke-width="4"/></g><g id="item2"><circle cx="1375" cy="1165" r="134" fill="#EAF4FD" stroke="none" stroke-width="4"/><g transform="translate(1276 1066) scale(1.98)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M21 70 40 49 57 56 82 24v52H21Z" fill="#EAF4FD" stroke="none"/>
+<path d="M12 13v73h76"/>
+<path d="M12 29h5m-5 19h5m-5 19h5m15 19v-5m18 5v-5m18 5v-5" stroke="#32699B"/>
+<path d="M21 70 40 49 57 56" stroke="#32699B"/>
+<path d="M57 56 85 20m-14 2 14-2 1 14" stroke="#8B0012" stroke-width="3.4"/>
+<g fill="#FFFFFF">
+<circle cx="21" cy="70" r="4"/>
+<circle cx="40" cy="49" r="4"/>
+<circle cx="57" cy="56" r="4"/>
+</g>
+</g>
+</g><text x="1570" y="1140" text-anchor="start" fill="#8B0012" font-size="98" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">研究报告</text><text x="1570" y="1279" text-anchor="start" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">研究方法、分析结果与局限性</text></g></svg>

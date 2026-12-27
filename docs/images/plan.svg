@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="510" viewBox="-55 -40 3190 1479" stroke-linejoin="round" stroke-linecap="round"><title>阶段计划 · 科研项目阶段计划（示意）</title><rect x="-55" y="-40" width="3190" height="1479" fill="#FFFFFF"/><g id="axis"><path d="M84 211L2975 211" fill="none" stroke="#32699B" stroke-width="8"/><path d="M3000 211l-33 -19v38Z" fill="#32699B"/></g><g id="phase0"><text x="385" y="116" text-anchor="middle" fill="#234A73" font-size="101" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">筹备期</text><circle cx="385" cy="211" r="28" fill="#FFFFFF" stroke="#234A73" stroke-width="7"/><circle cx="385" cy="211" r="12" fill="#234A73" stroke="none" stroke-width="4"/><g transform="translate(252 297) scale(2.66)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<circle cx="44" cy="56" r="34" fill="#EAF4FD"/>
+<circle cx="44" cy="56" r="23" fill="#FFFFFF" stroke="#32699B"/>
+<circle cx="44" cy="56" r="12" fill="#BAD1E7"/>
+<circle cx="44" cy="56" r="3" stroke="#8B0012" fill="#8B0012"/>
+<path d="M44 56L81 19" stroke="#8B0012"/>
+<path d="M66 34V22l13-13v12h12L78 34Z" fill="#8B0012" stroke="#8B0012"/>
+</g>
+</g><text x="385" y="687" text-anchor="middle" fill="#234A73" font-size="95" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">拟定方案</text><text x="385" y="832" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">明确任务分工</text><rect x="96" y="919" width="578" height="141" fill="#EAF4FD" rx="16" stroke="none" stroke-width="3"/><text x="385" y="1020" text-anchor="middle" fill="#234A73" font-size="86" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">项目计划书</text></g><g id="phase1"><text x="1155" y="116" text-anchor="middle" fill="#234A73" font-size="101" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">试行期</text><circle cx="1155" cy="211" r="28" fill="#FFFFFF" stroke="#234A73" stroke-width="7"/><circle cx="1155" cy="211" r="12" fill="#234A73" stroke="none" stroke-width="4"/><g transform="translate(1022 297) scale(2.66)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g fill="#EAF4FD">
+<circle cx="23" cy="42" r="9"/>
+<circle cx="77" cy="42" r="9"/>
+<path d="M9 74v-4a14 14 0 0 1 28-1v5ZM63 74v-5a14 14 0 0 1 28 1v4Z"/>
+</g>
+<path d="M31 29Q50 11 69 29" stroke="#32699B"/>
+<circle cx="50" cy="20" r="6" fill="#FFFFFF" stroke="#8B0012"/>
+<circle cx="50" cy="43" r="12" fill="#BAD1E7"/>
+<path d="M28 83v-5a22 18 0 0 1 44 0v5Z" fill="#BAD1E7"/>
+<path d="m43 61 7 10 7-10" fill="#FFFFFF"/>
+<path d="M38 83v-7m24 7v-7"/>
+</g>
+</g><text x="1155" y="687" text-anchor="middle" fill="#234A73" font-size="95" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">试填调查表</text><text x="1155" y="832" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">汇总填写疑问</text><rect x="866" y="919" width="578" height="141" fill="#EAF4FD" rx="16" stroke="none" stroke-width="3"/><text x="1155" y="1020" text-anchor="middle" fill="#234A73" font-size="86" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">表单修订稿</text></g><g id="phase2"><text x="1925" y="116" text-anchor="middle" fill="#234A73" font-size="101" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">实施期</text><circle cx="1925" cy="211" r="28" fill="#FFFFFF" stroke="#234A73" stroke-width="7"/><circle cx="1925" cy="211" r="12" fill="#234A73" stroke="none" stroke-width="4"/><g transform="translate(1792 297) scale(2.66)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<rect x="12" y="19" width="73" height="64" rx="6" fill="#FFFFFF"/>
+<path d="M12 38V25q0-6 6-6h61q6 0 6 6v13Z" fill="#BAD1E7"/>
+<path d="M28 11v16m40-16v16" stroke-width="3.4"/>
+<g stroke="#32699B">
+<path d="M24 49h5m8 0h5m8 0h5m8 0h5M24 60h5m8 0h5M24 71h5m8 0h5"/>
+</g>
+<circle cx="71" cy="71" r="18" fill="#EAF4FD"/>
+<path d="M71 60v11l8 5" stroke="#8B0012" stroke-width="3.4"/>
+</g>
+</g><text x="1925" y="687" text-anchor="middle" fill="#234A73" font-size="95" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">按计划采集</text><text x="1925" y="832" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">定期核查进度</text><rect x="1636" y="919" width="578" height="141" fill="#EAF4FD" rx="16" stroke="none" stroke-width="3"/><text x="1925" y="1020" text-anchor="middle" fill="#234A73" font-size="86" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">进度简报</text></g><g id="phase3"><text x="2695" y="116" text-anchor="middle" fill="#8B0012" font-size="101" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">总结期</text><circle cx="2695" cy="211" r="28" fill="#FFFFFF" stroke="#8B0012" stroke-width="7"/><circle cx="2695" cy="211" r="12" fill="#8B0012" stroke="none" stroke-width="4"/><g transform="translate(2562 297) scale(2.66)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M25 23H10q1 27 25 29M75 23h15Q89 50 65 52" fill="#EAF4FD"/>
+<path d="M45 57v8q0 7-8 10h26q-8-3-8-10v-8Z" fill="#BAD1E7"/>
+<path d="M25 14h50c-1 29-9 45-25 45S26 43 25 14Z" fill="#EAF4FD"/>
+<path d="M21 14h58" stroke-width="3.4"/>
+<rect x="29" y="75" width="42" height="12" rx="3" fill="#BAD1E7"/>
+<path d="m50 25 3.3 6.8 7.7 1.1-5.5 5.4 1.3 7.5-6.8-3.6-6.8 3.6 1.3-7.5-5.5-5.4 7.7-1.1Z" stroke="#8B0012" fill="#8B0012" stroke-width="2.8"/>
+</g>
+</g><text x="2695" y="687" text-anchor="middle" fill="#8B0012" font-size="95" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">复核结果</text><text x="2695" y="832" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">整理项目资料</text><rect x="2406" y="919" width="578" height="141" fill="#FBEFF1" rx="16" stroke="none" stroke-width="3"/><text x="2695" y="1020" text-anchor="middle" fill="#8B0012" font-size="86" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">结题报告</text></g><g id="takeaway"><rect x="18" y="1204" width="3044" height="180" fill="#EAF4FD" rx="18" stroke="none" stroke-width="3"/><text x="296" y="1326" text-anchor="middle" fill="#8B0012" font-size="98" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">进度检查</text><path d="M550 1236L550 1352" fill="none" stroke="#BAD1E7" stroke-width="4"/><text x="615" y="1326" text-anchor="start" fill="#234A73" font-size="90" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">按阶段核对任务、责任人及交付时间。</text></g></svg>

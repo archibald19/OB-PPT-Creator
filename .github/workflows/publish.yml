@@ -1,0 +1,53 @@
+name: Publish arch-ppt-creator
+on:
+  push:
+    branches: [main, master]
+    paths: [VERSION]
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: publish-arch-ppt-creator
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.event.repository.private && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the release commit
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check the package and both illustration sizes
+        run: python3 tools/package.py
+      - name: Publish a new version and verify downloaded assets
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          version="$(cat VERSION)"
+          [[ "$version" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          tag="arch-ppt-creator-$version"
+          if git show-ref --quiet --verify "refs/tags/$tag"; then
+            if [[ "$(git rev-list -1 "refs/tags/$tag")" != "$GITHUB_SHA" ]]; then
+              echo "::error::This version belongs to a different commit. Increment VERSION."
+              exit 1
+            fi
+          else
+            gh release create "$tag" "dist/$tag.zip" "dist/$tag.zip.sha256" \
+              --title "arch-ppt-creator $version" --target "$GITHUB_SHA" --latest \
+              --notes-file "releases/$version.md"
+          fi
+          check="$(mktemp -d)"
+          gh release download "$tag" --dir "$check" --pattern "$tag.zip" --pattern "$tag.zip.sha256"
+          cmp "dist/$tag.zip" "$check/$tag.zip"
+          cmp "dist/$tag.zip.sha256" "$check/$tag.zip.sha256"
+          (cd "$check" && sha256sum --check "$tag.zip.sha256")
+          gh release view "$tag" --json isDraft,url --jq 'if .isDraft then error("Release is still a draft") else .url end'

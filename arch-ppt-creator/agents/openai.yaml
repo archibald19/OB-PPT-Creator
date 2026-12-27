@@ -1,0 +1,13 @@
+interface:
+  display_name: arch-ppt-creator
+  short_description: 制作五种配色的通用演示文稿，统一章节导航、参考文献、页码与矢量插图
+  default_prompt: 请使用 $arch-ppt-creator 按现有素材制作汇报，先确定配色，再统一图表和页眉页脚。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

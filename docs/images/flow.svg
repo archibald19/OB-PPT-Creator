@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="510" viewBox="-55 -40 3190 1479" stroke-linejoin="round" stroke-linecap="round"><title>研究流程 · 多中心临床研究流程（示意）</title><rect x="-55" y="-40" width="3190" height="1479" fill="#FFFFFF"/><g id="stage0"><text x="385" y="107" text-anchor="middle" fill="#234A73" font-size="104" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">研究设计</text><path d="M20 152L750 152" fill="none" stroke="#BAD1E7" stroke-width="5"/><circle cx="385" cy="426" r="191" fill="#EAF4FD" stroke="none" stroke-width="4"/><g transform="translate(244.5 285.5) scale(2.81)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<circle cx="44" cy="56" r="34" fill="#EAF4FD"/>
+<circle cx="44" cy="56" r="23" fill="#FFFFFF" stroke="#32699B"/>
+<circle cx="44" cy="56" r="12" fill="#BAD1E7"/>
+<circle cx="44" cy="56" r="3" stroke="#8B0012" fill="#8B0012"/>
+<path d="M44 56L81 19" stroke="#8B0012"/>
+<path d="M66 34V22l13-13v12h12L78 34Z" fill="#8B0012" stroke="#8B0012"/>
+</g>
+</g><path d="M625 426L890 426" fill="none" stroke="#32699B" stroke-width="8"/><path d="M915 426l-33 -19v38Z" fill="#32699B"/><text x="385" y="766" text-anchor="middle" fill="#234A73" font-size="94" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">明确研究问题</text><text x="385" y="911" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">确定目标人群</text><text x="385" y="1038" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">界定研究结局</text></g><g id="stage1"><text x="1155" y="107" text-anchor="middle" fill="#234A73" font-size="104" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">各中心入组</text><path d="M790 152L1520 152" fill="none" stroke="#BAD1E7" stroke-width="5"/><circle cx="1155" cy="426" r="191" fill="#EAF4FD" stroke="none" stroke-width="4"/><g transform="translate(1014.5 285.5) scale(2.81)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M24 18h-8a4 4 0 0 0-4 4v61a4 4 0 0 0 4 4h44a4 4 0 0 0 4-4v-5" fill="#BAD1E7"/>
+<path d="M26 10h34l15 15v49q0 4-4 4H26q-4 0-4-4V14q0-4 4-4Z" fill="#FFFFFF"/>
+<path d="M60 10v15h15" fill="#BAD1E7"/>
+<path d="M32 25h15M32 36h32M32 47h13M32 58h7" stroke="#32699B"/>
+<path d="M75 75 89 89" stroke-width="3.4"/>
+<circle cx="64" cy="64" r="18" fill="#EAF4FD"/>
+<path d="m56 64 6 6 11-13" stroke="#8B0012" stroke-width="3.4"/>
+</g>
+</g><path d="M1395 426L1660 426" fill="none" stroke="#32699B" stroke-width="8"/><path d="M1685 426l-33 -19v38Z" fill="#32699B"/><text x="1155" y="766" text-anchor="middle" fill="#234A73" font-size="94" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">统一入组标准</text><text x="1155" y="911" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">核对入组条件</text><text x="1155" y="1038" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">取得知情同意</text></g><g id="stage2"><text x="1925" y="107" text-anchor="middle" fill="#234A73" font-size="104" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">数据汇总</text><path d="M1560 152L2290 152" fill="none" stroke="#BAD1E7" stroke-width="5"/><circle cx="1925" cy="426" r="191" fill="#EAF4FD" stroke="none" stroke-width="4"/><g transform="translate(1784.5 285.5) scale(2.81)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M21 70 40 49 57 56 82 24v52H21Z" fill="#EAF4FD" stroke="none"/>
+<path d="M12 13v73h76"/>
+<path d="M12 29h5m-5 19h5m-5 19h5m15 19v-5m18 5v-5m18 5v-5" stroke="#32699B"/>
+<path d="M21 70 40 49 57 56" stroke="#32699B"/>
+<path d="M57 56 85 20m-14 2 14-2 1 14" stroke="#8B0012" stroke-width="3.4"/>
+<g fill="#FFFFFF">
+<circle cx="21" cy="70" r="4"/>
+<circle cx="40" cy="49" r="4"/>
+<circle cx="57" cy="56" r="4"/>
+</g>
+</g>
+</g><path d="M2165 426L2430 426" fill="none" stroke="#8B0012" stroke-width="8"/><path d="M2455 426l-33 -19v38Z" fill="#8B0012"/><text x="1925" y="766" text-anchor="middle" fill="#234A73" font-size="94" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">核查数据质量</text><text x="1925" y="911" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">统一字段含义</text><text x="1925" y="1038" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">复核异常记录</text></g><g id="stage3"><text x="2695" y="107" text-anchor="middle" fill="#8B0012" font-size="104" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">统计分析</text><path d="M2330 152L3060 152" fill="none" stroke="#E5B4BB" stroke-width="5"/><circle cx="2695" cy="426" r="191" fill="#FBEFF1" stroke="none" stroke-width="4"/><g transform="translate(2554.5 285.5) scale(2.81)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M39 71c0-10-13-14-13-30a24 24 0 1 1 48 0c0 16-13 20-13 30Z" fill="#EAF4FD"/>
+<path d="M39 71h22v6q0 6-6 6H45q-6 0-6-6Z" fill="#BAD1E7"/>
+<path d="M46 89h8M39 77h22"/>
+<path d="M50 70V50m-10-9 10 9 10-9" stroke="#8B0012"/>
+<path d="M35 38q2-9 10-12" stroke="#32699B"/>
+<path d="M16 42H9m82 0h-7M20 25l-6-4m66 4 6-4M32 14l-4-5m40 5 4-5" stroke="#32699B"/>
+</g>
+</g><text x="2695" y="766" text-anchor="middle" fill="#8B0012" font-size="94" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">解释研究结果</text><text x="2695" y="911" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">报告效应量</text><text x="2695" y="1038" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">说明适用范围</text></g><g id="takeaway"><rect x="18" y="1204" width="3044" height="180" fill="#EAF4FD" rx="18" stroke="none" stroke-width="3"/><text x="296" y="1326" text-anchor="middle" fill="#8B0012" font-size="98" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">协作要点</text><path d="M550 1236L550 1352" fill="none" stroke="#BAD1E7" stroke-width="4"/><text x="615" y="1326" text-anchor="start" fill="#234A73" font-size="90" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">各中心使用同一份研究方案和数据字典。</text></g></svg>

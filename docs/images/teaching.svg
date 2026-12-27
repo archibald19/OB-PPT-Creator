@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="510" viewBox="-55 -40 3190 1479" stroke-linejoin="round" stroke-linecap="round"><title>教学拆解 · 儿童身长曲线读图练习（示意）</title><rect x="-55" y="-40" width="3190" height="1479" fill="#FFFFFF"/><g id="lesson0"><text x="516" y="107" text-anchor="middle" fill="#234A73" font-size="104" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">提出问题</text><path d="M39 152L993 152" fill="none" stroke="#BAD1E7" stroke-width="5"/><circle cx="516" cy="421" r="190" fill="#EAF4FD" stroke="none" stroke-width="4"/><g transform="translate(374 279) scale(2.84)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M12 12v76h76"/>
+<path d="M20 16h64v10H20z" fill="#8B0012" stroke="#8B0012"/>
+<path d="M20 31h40v10H20z" fill="#BAD1E7"/>
+<path d="M20 49h53v10H20z" fill="#32699B" stroke="#32699B"/>
+<path d="M20 64h30v10H20z" fill="#BAD1E7"/>
+</g>
+</g><text x="516" y="770" text-anchor="middle" fill="#234A73" font-size="94" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">如何读生长曲线</text><text x="516" y="915" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">找出测量日期</text><text x="516" y="1042" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">辨认对应的年龄</text><path d="M1028 237L1028 1048" fill="none" stroke="#BAD1E7" stroke-width="4"/></g><g id="lesson1"><text x="1540" y="107" text-anchor="middle" fill="#234A73" font-size="104" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">看图示范</text><path d="M1063 152L2017 152" fill="none" stroke="#BAD1E7" stroke-width="5"/><circle cx="1540" cy="421" r="190" fill="#EAF4FD" stroke="none" stroke-width="4"/><g transform="translate(1398 279) scale(2.84)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M24 18h-8a4 4 0 0 0-4 4v61a4 4 0 0 0 4 4h44a4 4 0 0 0 4-4v-5" fill="#BAD1E7"/>
+<path d="M26 10h34l15 15v49q0 4-4 4H26q-4 0-4-4V14q0-4 4-4Z" fill="#FFFFFF"/>
+<path d="M60 10v15h15" fill="#BAD1E7"/>
+<path d="M32 25h15M32 36h32M32 47h13M32 58h7" stroke="#32699B"/>
+<path d="M75 75 89 89" stroke-width="3.4"/>
+<circle cx="64" cy="64" r="18" fill="#EAF4FD"/>
+<path d="m56 64 6 6 11-13" stroke="#8B0012" stroke-width="3.4"/>
+</g>
+</g><text x="1540" y="770" text-anchor="middle" fill="#234A73" font-size="94" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">定位测量值</text><text x="1540" y="915" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">横轴找到月龄</text><text x="1540" y="1042" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">纵轴找到身长</text><path d="M2052 237L2052 1048" fill="none" stroke="#BAD1E7" stroke-width="4"/></g><g id="lesson2"><text x="2564" y="107" text-anchor="middle" fill="#8B0012" font-size="104" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">课堂练习</text><path d="M2087 152L3041 152" fill="none" stroke="#E5B4BB" stroke-width="5"/><circle cx="2564" cy="421" r="190" fill="#FBEFF1" stroke="none" stroke-width="4"/><g transform="translate(2422 279) scale(2.84)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<rect x="28" y="12" width="60" height="45" rx="3" fill="#EAF4FD"/>
+<path d="M24 12h67M52 46l11-10 8 3 9-11m-9 0h9v9" stroke="#32699B"/>
+<circle cx="28" cy="37" r="10" fill="#FFFFFF"/>
+<path d="M12 72v-6q0-13 16-13 8 0 13 6l11-8q4-3 7 1 2 3-1 6L43 72Z" fill="#BAD1E7"/>
+<path d="m21 54 7 9 6-9" fill="#FFFFFF"/>
+<path d="M56 53 69 39" stroke="#8B0012"/>
+<path d="M15 73h45l-3 15H18Z" fill="#EAF4FD"/>
+<rect x="10" y="68" width="55" height="7" rx="2" fill="#BAD1E7"/>
+</g>
+</g><text x="2564" y="770" text-anchor="middle" fill="#8B0012" font-size="94" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">描述生长变化</text><text x="2564" y="915" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">标出历次测量点</text><text x="2564" y="1042" text-anchor="middle" fill="#000000" font-size="85" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">连线并说明趋势</text></g><g id="takeaway"><rect x="18" y="1204" width="3044" height="180" fill="#EAF4FD" rx="18" stroke="none" stroke-width="3"/><text x="296" y="1326" text-anchor="middle" fill="#8B0012" font-size="98" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">课堂提问</text><path d="M550 1236L550 1352" fill="none" stroke="#BAD1E7" stroke-width="4"/><text x="615" y="1326" text-anchor="start" fill="#234A73" font-size="90" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">单次测量与连续记录各能说明什么？</text></g></svg>

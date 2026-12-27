@@ -1,0 +1,22 @@
+# 本地构建与缓存
+dist/
+__pycache__/
+*.pyc
+*.zip
+
+# 课件与原始素材
+*.pptx
+*.ppt
+*.xlsx
+*.docx
+*.csv
+*.jpg
+*.jpeg
+*.heic
+*.webp
+*.png
+*.pdf
+# 本机配置
+.env
+.env.*
+.DS_Store

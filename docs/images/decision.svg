@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="510" viewBox="-55 -40 3190 1479" stroke-linejoin="round" stroke-linecap="round"><title>决策分支 · 健康服务回访安排（示意）</title><rect x="-55" y="-40" width="3190" height="1479" fill="#FFFFFF"/><g id="labels"><text x="502.5" y="105" text-anchor="middle" fill="#234A73" font-size="103" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">确认意愿</text><path d="M18 152L987 152" fill="none" stroke="#BAD1E7" stroke-width="5"/><text x="1540.5" y="105" text-anchor="middle" fill="#234A73" font-size="103" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">回访安排</text><path d="M1054 152L2027 152" fill="none" stroke="#BAD1E7" stroke-width="5"/><text x="2579" y="105" text-anchor="middle" fill="#8B0012" font-size="103" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">记录结果</text><path d="M2101 152L3057 152" fill="none" stroke="#E5B4BB" stroke-width="5"/></g><g id="question"><g transform="translate(276.5 298.5) scale(3.49)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="m50 10 21 16-21 16-21-16Z" fill="#EAF4FD"/>
+<path d="M29 26H19q-2 0-2 3v31m-6-7 6 7 6-7M71 26h10q2 0 2 3v31m-6-7 6 7 6-7" stroke="#32699B"/>
+<rect x="8" y="66" width="32" height="22" rx="5" fill="#EAF4FD"/>
+<rect x="60" y="66" width="32" height="22" rx="5" fill="#BAD1E7"/>
+<path d="m17 77 5 5 9-10" stroke="#32699B"/>
+<path d="m71 72 10 10m0-10L71 82" stroke="#8B0012"/>
+<circle cx="50" cy="26" r="4" fill="#234A73"/>
+</g>
+</g><text x="451" y="767" text-anchor="middle" fill="#234A73" font-size="97" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">家庭是否愿意</text><text x="451" y="901" text-anchor="middle" fill="#234A73" font-size="97" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">继续回访？</text></g><g id="fork"><path d="M821 638L978 638" fill="none" stroke="#32699B" stroke-width="8"/><path d="M978 390L978 875" fill="none" stroke="#32699B" stroke-width="8"/><circle cx="978" cy="638" r="15" fill="#32699B" stroke="none" stroke-width="4"/></g><g id="branch0"><path d="M978 390L1086 390" fill="none" stroke="#234A73" stroke-width="8"/><path d="M1111 390l-33 -19v38Z" fill="#234A73"/><rect x="1139" y="322" width="231" height="136" fill="#EAF4FD" rx="15" stroke="none" stroke-width="3"/><text x="1254" y="418" text-anchor="middle" fill="#234A73" font-size="92" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">是</text><text x="1719" y="354" text-anchor="middle" fill="#234A73" font-size="93" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">商定时间</text><text x="1719" y="483" text-anchor="middle" fill="#000000" font-size="82" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">确认联系方式</text><path d="M2054 390L2216 390" fill="none" stroke="#234A73" stroke-width="8"/><path d="M2241 390l-33 -19v38Z" fill="#234A73"/><g transform="translate(2275 293) scale(1.94)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<rect x="12" y="19" width="73" height="64" rx="6" fill="#FFFFFF"/>
+<path d="M12 38V25q0-6 6-6h61q6 0 6 6v13Z" fill="#BAD1E7"/>
+<path d="M28 11v16m40-16v16" stroke-width="3.4"/>
+<g stroke="#32699B">
+<path d="M24 49h5m8 0h5m8 0h5m8 0h5M24 60h5m8 0h5M24 71h5m8 0h5"/>
+</g>
+<circle cx="71" cy="71" r="18" fill="#EAF4FD"/>
+<path d="M71 60v11l8 5" stroke="#8B0012" stroke-width="3.4"/>
+</g>
+</g><text x="2763" y="418" text-anchor="middle" fill="#234A73" font-size="93" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">登记预约</text></g><g id="branch1"><path d="M978 875L1086 875" fill="none" stroke="#8B0012" stroke-width="8"/><path d="M1111 875l-33 -19v38Z" fill="#8B0012"/><rect x="1139" y="807" width="231" height="136" fill="#FBEFF1" rx="15" stroke="none" stroke-width="3"/><text x="1254" y="903" text-anchor="middle" fill="#8B0012" font-size="92" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">否</text><text x="1719" y="839" text-anchor="middle" fill="#8B0012" font-size="93" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">尊重意愿</text><text x="1719" y="968" text-anchor="middle" fill="#000000" font-size="82" font-weight="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">记录沟通结果</text><path d="M2054 875L2216 875" fill="none" stroke="#8B0012" stroke-width="8"/><path d="M2241 875l-33 -19v38Z" fill="#8B0012"/><g transform="translate(2275 778) scale(1.94)">
+<g stroke="#234A73" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M24 18h-8a4 4 0 0 0-4 4v61a4 4 0 0 0 4 4h44a4 4 0 0 0 4-4v-5" fill="#BAD1E7"/>
+<path d="M26 10h34l15 15v49q0 4-4 4H26q-4 0-4-4V14q0-4 4-4Z" fill="#FFFFFF"/>
+<path d="M60 10v15h15" fill="#BAD1E7"/>
+<path d="M32 25h15M32 36h32M32 47h13M32 58h7" stroke="#32699B"/>
+<path d="M75 75 89 89" stroke-width="3.4"/>
+<circle cx="64" cy="64" r="18" fill="#EAF4FD"/>
+<path d="m56 64 6 6 11-13" stroke="#8B0012" stroke-width="3.4"/>
+</g>
+</g><text x="2763" y="903" text-anchor="middle" fill="#8B0012" font-size="93" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">结束回访</text></g><g id="takeaway"><rect x="18" y="1204" width="3044" height="180" fill="#EAF4FD" rx="18" stroke="none" stroke-width="3"/><text x="296" y="1326" text-anchor="middle" fill="#8B0012" font-size="98" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">服务原则</text><path d="M550 1236L550 1352" fill="none" stroke="#BAD1E7" stroke-width="4"/><text x="615" y="1326" text-anchor="start" fill="#234A73" font-size="90" font-weight="700" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">由家庭自主决定是否继续接受回访。</text></g></svg>
